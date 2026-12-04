@@ -1,0 +1,14 @@
+forge_implicit_head 1
+# Continuous field recipe. No vertices, faces, UVs, or mesh conversion.
+head_width 1.00
+jaw_width 1.00
+nose_projection 1.00
+eye_opening 1.00
+age 0.68
+skin 0.30 0.205 0.145
+hair 0.018 0.013 0.010
+background 0.012 0.016 0.021
+camera_yaw 0.28
+camera_pitch 0.02
+camera_distance 5.6
+fov_degrees 35

@@ -1,0 +1,69 @@
+asset volumetric_shrine_sanctum {
+    tags "shrine", "volumetric", "god_rays", "reaction_diffusion", "perceive"
+
+    material ancient_turing_bronze {
+        substrate "bronze"
+        pattern "hammered"
+        scale 12.0
+        bump 0.024
+        seam_wear 0.42
+        cavity_patina 0.55
+        roughness 0.28
+        metallic 0.90
+        patina_color [0.14, 0.32, 0.24]
+    }
+
+    material spirit_ember {
+        substrate "stone"
+        albedo [0.95, 0.50, 0.12]
+        roughness 0.20
+        metallic 0.0
+        emissive [1.0, 0.55, 0.14]
+    }
+
+    atmosphere {
+        preset "shrine_incense"
+        density 0.16
+        height_falloff 0.32
+        anisotropy 0.84
+        plume [0.45, 1.6]
+        gi_bounces 1
+        sun_direction [-0.28, 0.48, 0.83]
+        sun_kelvin 3400
+        contrast 4.8
+        rim_separation 0.28
+        bloom 0.30
+    }
+
+    // Cracked granite sanctuary floor
+    plinth = ground(displace(box([3.8m, 18cm, 3.0m], bevel: 12mm, material: "granite"),
+                             field: "cellular_cracks", amplitude: 4mm, frequency: 4.5, seed: 11))
+
+    // Back sanctuary wall with 3 tall clerestory window slits + roof overhang to collimate sun into god-ray beams!
+    wall_raw = transform(box([3.8m, 2.8m, 22cm], bevel: 8mm, material: "dark_oak"), translation: [0m, 1.58m, 1.25m])
+    w1 = carve(wall_raw, dimensions: [32cm, 1.85m, 50cm], center: [-82cm, 1.72m, 1.25m])
+    w2 = carve(w1, dimensions: [36cm, 1.95m, 50cm], center: [0m, 1.76m, 1.25m])
+    back_wall = carve(w2, dimensions: [32cm, 1.85m, 50cm], center: [82cm, 1.72m, 1.25m])
+
+    roof_canopy = transform(box([3.9m, 18cm, 1.8m], bevel: 1cm, material: "dark_oak"), translation: [0m, 3.02m, 55cm])
+
+    // Fluted cedar sanctuary columns
+    fluted_col = displace(box([26cm, 2.66m, 26cm], bevel: 1cm, material: "aged_cedar"),
+                          field: "fluted", amplitude: 9mm, lobes: 12, frequency: 6.0)
+    col_l = transform(ground(fluted_col, floor: 18cm), translation: [1.45m, 0m, -45cm])
+    col_r = transform(ground(fluted_col, floor: 18cm), translation: [-1.45m, 0m, -45cm])
+
+    // Centerpiece relic monolith sculpted via Swift-Hohenberg Turing reaction-diffusion math
+    relic_core = displace(box([50cm, 1.32m, 50cm], bevel: 24mm, material: "ancient_turing_bronze"),
+                          field: "reaction_diffusion", amplitude: 12mm, frequency: 7.5, octaves: 3, seed: 19)
+    relic = transform(ground(relic_core, floor: 18cm), translation: [0m, 0m, -12cm])
+    ember = transform(box([18cm, 34cm, 18cm], bevel: 2cm, material: "spirit_ember"), translation: [0m, 1.70m, -12cm])
+
+    require grounding(plinth) <= 1mm
+    require pbr_valid() <= 0
+    require lighting_quality() <= 0
+    require detail_spectrum() <= 0
+
+    show plinth, back_wall, roof_canopy, col_l, col_r, relic, ember
+    inspect cinematic perceive
+}

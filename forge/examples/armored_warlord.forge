@@ -1,0 +1,46 @@
+asset armored_warlord {
+    role "character"
+    use_style "iron_armory"
+    tags "character", "warlord", "articulated_hands", "damascus", "secondary_cape"
+
+    material folded_tamahagane {
+        substrate "forged_steel"
+        pattern "damascus"
+        scale 18.0
+        bump 0.025
+        seam_wear 0.38
+        cavity_patina 0.28
+        roughness 0.22
+        metallic 0.96
+    }
+
+    torso = transform(box([36cm, 62cm, 24cm], bevel: 9mm, material: "dark_oak"), translation: [0m, 120cm, 0m])
+    head = transform(box([22cm, 26cm, 22cm], bevel: 9mm, material: "leather"), translation: [0m, 166cm, 0m])
+    visor = transform(box([19cm, 5cm, 4cm], bevel: 4mm, material: "forged_steel"), translation: [0m, 170cm, -11cm])
+    arm_l = transform(box([70cm, 12cm, 12cm], bevel: 8mm, material: "dark_oak"), translation: [51cm, 142cm, 0m])
+    arm_r = transform(box([70cm, 12cm, 12cm], bevel: 8mm, material: "dark_oak"), translation: [-51cm, 142cm, 0m])
+    leg_l = ground(transform(box([16cm, 94cm, 16cm], bevel: 8mm, material: "iron"), translation: [12cm, 0m, 0m]))
+    leg_r = ground(transform(box([16cm, 94cm, 16cm], bevel: 8mm, material: "iron"), translation: [-12cm, 0m, 0m]))
+    statue = union(torso, head, visor, arm_l, arm_r, leg_l, leg_r)
+
+    rigged = auto_rig(statue, archetype: "humanoid", hands: "articulated", height: 180cm)
+    morphed = facial_morphs(rigged, preset: "combat", active: "battleCry", weight: 0.9)
+
+    katana = transform(extrude(profile: profiles.blade, height: human.arm_reach, divisions: 4, taper: 0.72, material: "folded_tamahagane"),
+                       rotation_degrees: [-90deg, 0deg, 0deg], translation: [-74cm, 132cm, 0m])
+    gripped = grip(morphed, hand: "right", target: katana, style: "power")
+    striding = gait(gripped, style: "walk", duration: 1.2s, time: 0.3s)
+
+    cape = transform(box([46cm, 82cm, 2cm], bevel: 4mm, material: "leather"), translation: [0m, 108cm, 16cm])
+    warlord = secondary_motion(striding, part: cape, attach_bone: "Spine1", prefix: "Cape", segments: 5, wind: [0.3, 0.0, 1.4], time: 0.4s)
+
+    require rig_integrity(rigged) <= 0
+    require morph_integrity(morphed) <= 0
+    require grip_quality(gripped) <= 2mm
+    require motion_quality(warlord) <= 8mm
+    require pbr_valid() <= 0
+    require style_compliance() <= 0
+
+    show warlord, katana
+    inspect pbr sockets
+}

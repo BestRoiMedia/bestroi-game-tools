@@ -1,0 +1,13 @@
+# All lengths become metres; geometry is native C++.
+asset joinery {
+    post_blank = box([24cm, 180cm, 24cm], bevel: 4mm, material: "aged_cedar")
+    post = ground(post_blank)
+    beam = box([140cm, 18cm, 28cm], bevel: 3mm, material: "aged_cedar")
+    mount beam.bottom -> post.top flush as lintel
+    require grounding(post) <= 0.1mm
+    require contact(lintel.bottom, post.top) <= 0.1mm
+    require interpenetration(post, lintel) <= 0.1mm3
+    show post, lintel
+    inspect clay sockets wireframe slice
+    capture turntable duration: 2s fps: 24
+}

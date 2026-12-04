@@ -1,0 +1,23 @@
+asset weathered_pillar {
+    param state = "intact"
+    param age = 0.65
+    param height = 2.2m
+
+    role "prop"
+    use_style "dojo_timber"
+    tags "timber", "pillar", "destructible", "modular"
+    variants "intact", "damaged"
+
+    blank = ground(box([26cm, height, 26cm], bevel: 6mm, material: "aged_cedar"))
+    slotted = mortise(blank, socket: "top", dimensions: [8cm, 10cm, 8cm])
+    aged = weather(slotted, age: age, seed: 12)
+    splintered = fracture(aged, pieces: 6, seed: 42, grain: [0, 1, 0])
+
+    pillar = select_state(state, intact: aged, damaged: splintered)
+    require grounding(pillar) <= 0.2mm
+    require style_compliance() <= 0
+
+    show pillar
+    inspect clay sockets
+    capture fracture duration: 1.5s fps: 24
+}

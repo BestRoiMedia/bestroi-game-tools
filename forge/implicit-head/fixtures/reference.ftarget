@@ -1,0 +1,20 @@
+forge_face_landmarks 1
+# VLM-annotated normalized image coordinates, x right, y down.
+eye_left 0.4463 0.3991
+eye_right 0.6563 0.4017
+nose_tip 0.5752 0.4990
+mouth_left 0.4932 0.5820
+mouth_center 0.5723 0.5820
+mouth_right 0.6475 0.5833
+chin 0.5664 0.6868
+brow_left 0.4414 0.3568
+brow_right 0.6641 0.3613
+temple_left 0.2640 0.3700
+temple_right 0.7832 0.3850
+scalp_top 0.5107 0.1289
+forehead 0.5518 0.2500
+cheek_left 0.3418 0.4700
+cheek_right 0.7266 0.4810
+jaw_left 0.3400 0.6470
+jaw_right 0.7250 0.6470
+neck_center 0.5840 0.7650

@@ -1,0 +1,10 @@
+build*/
+__pycache__/
+*.pyc
+.DS_Store
+
+.forge-cache/
+.forge-registry/
+forge-output/
+forge-bundle/
+forge-diff/

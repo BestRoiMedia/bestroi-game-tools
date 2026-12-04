@@ -1,0 +1,68 @@
+GEMINI HANDOFF — BUILD THE NATIVE MATHEMATICAL ANATOMY LAYER
+
+Local package URL: http://127.0.0.1:8827/
+Full contract: http://127.0.0.1:8827/spec
+Registry: http://127.0.0.1:8827/registry.fana
+Family contracts: http://127.0.0.1:8827/FAMILIES.tsv
+Archive: http://127.0.0.1:8827/handoff.zip
+These URLs work on the host Mac; elsewhere use the downloaded archive.
+
+Read SPEC.txt, FAMILIES.tsv and registry.fana in this directory. Inspect both atlas images and all nine source references listed in references.tsv. SPEC.txt wins over any picture labels, especially world axes and the
+clearance-offset sign. These files are a proposal, not executable current Forge.
+
+Scope: C++20/23 + GPU, native Mac, polygon-free core geometry, pose, inspection and
+video. Preserve your current Forge work; add an anatomy module/adapter. No Python,
+Blender, Unreal/Unity or hidden triangle-mesh fallback. No automatic paid jobs.
+
+Deliver a typed semantic anatomy DAG that an agent can modify through parameters,
+measurements, sockets, seam/contact constraints and solver objectives. Do not turn
+the registry into a disconnected pile of smooth-unioned balls. It names feature
+instances; the required bindings contain their actual geometry and attachments.
+All registry evidence starts UNBOUND. Do not invent measured values or treat this
+sheet's illustrative colors as normal/depth data. Unknown measurements remain
+explicit design priors or blocked bindings, with provenance and uncertainty.
+
+Core mathematical families and exact obligations are in SPEC.txt section 3 and
+FAMILIES.tsv. Instance keys cover surfaces, bones, joints, facial features, hands,
+feet, muscle subdivisions, tendons, layers, clothing and optional major internals.
+Feature counts are construction-instance counts, not a clinical anatomical count.
+Use declared physical-owner/alias links where names refer to one real structure.
+
+Suggested native separation, adaptable to your current architecture:
+- AnatomyTypes: units, RegionID, FrameID, Evidence, typed parameter/covariance.
+- AnatomyRegistry: validated feature/family definitions, presence and aliases.
+- AnatomyRecipe: immutable DAG, source spans, hashing and incremental compilation.
+- AnatomyCharts: closed loft, periodic sections, trim charts, seams and cavities.
+- AnatomyConstraints: binding/contact/stitching, joint/tendon, deformation and fit.
+- AnatomyFields.metal: value/gradient/conservative-bound evaluation and tracing.
+- AnatomyFit: calibrated multiview fitting and explicit uncertainty/coverage.
+- AnatomyInspect: canonical multiview images, diagnostics and actual field probes.
+- AnatomyCloth: pattern/ease, sockets, drape and layered collisions.
+- AnatomyCapture: deterministic camera tracks and native AVFoundation video.
+Names are suggestions, not a demand to replace your current source layout.
+
+Implement in stages G0–G6 from SPEC.txt. First prove a head chart system with real
+lids wrapping globes, nose/ear/mouth cavities and continuous jaw-neck/back-nape.
+Then instantiate and validate the body, including complete digits and true rear
+coverage; add pose/tissue constraints and garment fitting. Match the samurai from
+actual reference observations, not the colored suit design. Body proportions in
+the new image are inferred and need explicit design/fitting parameters.
+
+Every feature requires a binding record containing:
+family version, parent physical owner, local frame transform, family parameter
+values/units, required attachment references, presence/variant, material role,
+evidence IDs, visibility/confidence/covariance, solver residuals, bounds and cache
+hash. Family parameter names and tests are listed in FAMILIES.tsv. Reject unresolved
+mandatory bindings when instantiating a finished asset; parsing the unbound registry
+is allowed and must preserve the unresolved-slot list.
+
+Expose: construct, stitch, preserve, solve, pose, measure, assert, inspect,
+fit_garment, capture, diff, and uncertainty/coverage queries. Define/version the
+executable syntax separately; do not pretend the illustrative API signatures or
+FANA_REGISTRY grammar are already current Forge commands.
+
+Report each milestone with native captures + saved recipes + numeric checks and
+explicit remaining failures. Numeric validity is not visual likeness approval.
+Actual frontal/profile/back/top/under-jaw and held-out poses are mandatory.
+No new engine was implemented by the author of this handoff; the included C++ tools
+only emit the registry and serve this static local brief.

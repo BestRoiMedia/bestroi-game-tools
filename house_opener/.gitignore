@@ -1,0 +1,13 @@
+# Bought pack content and outputs never go in git (licence)
+*.fbx
+*.FBX
+*.blend
+*.blend1
+*.png
+*.npz
+*.tga
+*.unitypackage
+out/
+demo*/
+work/
+__pycache__/

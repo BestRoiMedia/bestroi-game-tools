@@ -1,0 +1,6 @@
+{"cmd":"hello"}
+{"cmd":"create","id":"post","dimensions":[0.24,3.8,0.24],"bevel":0.006,"mortise":true}
+{"cmd":"inspect","id":"post"}
+{"cmd":"cut","id":"post","normal":[0,1,0],"offset":0.3,"outputs":["upper","lower"]}
+{"cmd":"inspect","id":"upper"}
+{"cmd":"inspect","id":"lower"}

@@ -1,0 +1,375 @@
+{
+ "name": "clover_hollow",
+ "seed": 11,
+ "size": 513,
+ "world_m": 512,
+ "height_m": 180,
+ "layers": [
+  {
+   "type": "fbm",
+   "scale_m": 300,
+   "octaves": 6,
+   "amp_m": 46,
+   "warp": {
+    "amp_m": 45,
+    "scale_m": 260
+   }
+  },
+  {
+   "type": "ridged",
+   "scale_m": 170,
+   "octaves": 5,
+   "amp_m": 28,
+   "sharpness": 1.6,
+   "warp": {
+    "amp_m": 30,
+    "scale_m": 160
+   }
+  },
+  {
+   "type": "fbm",
+   "scale_m": 24,
+   "octaves": 3,
+   "amp_m": 1.5
+  }
+ ],
+ "shapes": [
+  {
+   "type": "edge_rise",
+   "sides": "wen",
+   "rise_m": 40,
+   "width_m": 150
+  },
+  {
+   "type": "ramp",
+   "from": [
+    256,
+    0
+   ],
+   "to": [
+    256,
+    512
+   ],
+   "rise_m": 22
+  },
+  {
+   "type": "valley",
+   "path": [
+    [
+     262,
+     -20
+    ],
+    [
+     250,
+     90
+    ],
+    [
+     282,
+     190
+    ],
+    [
+     246,
+     300
+    ],
+    [
+     226,
+     400
+    ],
+    [
+     238,
+     520
+    ]
+   ],
+   "width_m": 400,
+   "floor_m": 44,
+   "depth_m": 70,
+   "depth_end_m": 58,
+   "profile": "v",
+   "power": 1.25,
+   "soften": 0.85,
+   "soften_m": 24,
+   "floor_grade": 0.06
+  },
+  {
+   "type": "valley",
+   "path": [
+    [
+     272,
+     210
+    ],
+    [
+     350,
+     250
+    ],
+    [
+     440,
+     300
+    ],
+    [
+     520,
+     330
+    ]
+   ],
+   "width_m": 170,
+   "floor_m": 4,
+   "depth_m": 22,
+   "profile": "v",
+   "power": 1.6,
+   "soften": 0.5
+  },
+  {
+   "type": "valley",
+   "path": [
+    [
+     244,
+     130
+    ],
+    [
+     170,
+     150
+    ],
+    [
+     90,
+     190
+    ],
+    [
+     -10,
+     200
+    ]
+   ],
+   "width_m": 160,
+   "floor_m": 4,
+   "depth_m": 20,
+   "profile": "v",
+   "power": 1.6,
+   "soften": 0.5
+  }
+ ],
+ "erosion": {
+  "stream_power": {
+   "iterations": 40,
+   "k": 0.008,
+   "diffusion": 0.02
+  },
+  "hydraulic": {
+   "droplets": 40000,
+   "steps": 56,
+   "capacity": 5.0,
+   "erode": 0.3,
+   "deposit": 0.25,
+   "radius": 2
+  },
+  "thermal": {
+   "iterations": 25,
+   "talus_deg": 34,
+   "rate": 0.4
+  },
+  "smooth_m": 0.8
+ },
+ "rivers": [
+  {
+   "name": "creek",
+   "route": "auto",
+   "from": [
+    236,
+    505
+   ],
+   "to": [
+    264,
+    3
+   ],
+   "width_m": 5,
+   "depth_m": 1.4,
+   "water_depth_m": 0.6,
+   "bank_m": 5,
+   "height_cost": 600,
+   "meander": {
+    "amp_m": 5,
+    "scale_m": 45
+   }
+  }
+ ],
+ "roads": [
+  {
+   "name": "hollow_road",
+   "route": "auto",
+   "from": [
+    282,
+    8
+   ],
+   "to": [
+    246,
+    395
+   ],
+   "width_m": 4.5,
+   "shoulder_m": 1.0,
+   "max_grade": 0.11,
+   "avoid_water_m": 14,
+   "water_cost": 40,
+   "slope_cost": 6,
+   "grade_smooth_m": 30,
+   "max_cut_m": 6,
+   "max_fill_m": 6
+  }
+ ],
+ "pads": [
+  {
+   "name": "house_lower",
+   "along": {
+    "road": "hollow_road",
+    "t": 0.18
+   },
+   "size_m": [
+    13,
+    10
+   ],
+   "blend_m": 3
+  },
+  {
+   "name": "house_trailer",
+   "along": {
+    "road": "hollow_road",
+    "t": 0.38
+   },
+   "size_m": [
+    18,
+    8
+   ],
+   "blend_m": 3
+  },
+  {
+   "name": "house_church",
+   "along": {
+    "road": "hollow_road",
+    "t": 0.58
+   },
+   "size_m": [
+    16,
+    11
+   ],
+   "blend_m": 3
+  },
+  {
+   "name": "house_upper",
+   "along": {
+    "road": "hollow_road",
+    "t": 0.86
+   },
+   "size_m": [
+    12,
+    10
+   ],
+   "blend_m": 3
+  }
+ ],
+ "splat": {
+  "resolution": 512,
+  "layers": [
+   {
+    "name": "grass",
+    "color": [
+     0.33,
+     0.4,
+     0.17
+    ],
+    "base": true,
+    "when": {
+     "slope": [
+      null,
+      22,
+      8
+     ],
+     "dist_pad": [
+      null,
+      26,
+      14
+     ]
+    },
+    "weight": 1.2
+   },
+   {
+    "name": "leaf_litter",
+    "color": [
+     0.34,
+     0.25,
+     0.14
+    ],
+    "when": {
+     "slope": [
+      null,
+      40,
+      8
+     ]
+    },
+    "noise": {
+     "scale_m": 25,
+     "amount": 0.5
+    }
+   },
+   {
+    "name": "dirt",
+    "color": [
+     0.38,
+     0.29,
+     0.19
+    ],
+    "when": {
+     "flow": [
+      2.2,
+      null,
+      0.6
+     ]
+    },
+    "force": {
+     "road": 1.0
+    }
+   },
+   {
+    "name": "rock",
+    "color": [
+     0.36,
+     0.34,
+     0.3
+    ],
+    "when": {
+     "slope": [
+      44,
+      null,
+      8
+     ]
+    }
+   },
+   {
+    "name": "gravel",
+    "color": [
+     0.47,
+     0.44,
+     0.38
+    ],
+    "when": {
+     "dist_water": [
+      null,
+      1.5,
+      2.0
+     ]
+    }
+   }
+  ]
+ },
+ "mesh": {
+  "lod0_max_tris": 300000
+ },
+ "render": {
+  "eye": [
+   330,
+   -70,
+   150
+  ],
+  "target": [
+   252,
+   230,
+   40
+  ],
+  "lens": 30
+ }
+}

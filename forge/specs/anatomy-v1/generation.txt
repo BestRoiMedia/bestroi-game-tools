@@ -1,0 +1,12 @@
+Provider: built-in image_gen.imagegen.
+Calls for this job: 2 attempts; 1 successful image; 1 output-moderation rejection.
+Blocked-call request ID: a3fd414b-59b4-43d4-ac99-009e96617b1e.
+Blocked call billing was not returned by the tool. No automatic replay of that dispatch occurred.
+The second prompt explicitly requested a fully covering opaque motion-capture suit and separate non-tissue mechanical diagrams. It produced the saved image.
+Paid judge calls: 0. Tripo calls: 0.
+Inputs: <DESKTOP_DIR>/ai-reflect.png and <GAMES_DIR>/Dojo/review/implicit-head/forge07/views/front.png.
+Saved output: assets/whole-body-atlas.png.
+Successful prompt: prompt.txt. Initial blocked prompt: blocked-prompt.txt.
+Generated source: <GENERATED_IMAGES_DIR>/01a215bb-705e-79e0-833f-7847779c1440/exec-fcf54dd1-f610-4ff7-8755-72ca3c470910.png.
+The image is an inferred character-construction reference, not a measured body or a valid numerical field map.
+Known diagram errors: some axis conventions differ from SPEC.txt; the shown plus-sign clearance offset is incorrect under the contract's signed-distance convention. Use d_clear=d_body-clearance.

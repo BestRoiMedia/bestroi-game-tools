@@ -1,0 +1,34 @@
+asset playable_hall {
+    role "architecture"
+    use_style "dojo_timber"
+    tags "hall", "playable", "doorway", "joinery"
+
+    floor_slab = transform(box([6m, 16cm, 6m], bevel: joinery.bevel_timber, material: "aged_cedar"),
+                           translation: [0m, -8cm, 0m])
+
+    // Partition walls flanking a human-scale doorway
+    wall_left = ground(transform(box([2.2m, 2.5m, 18cm], bevel: joinery.bevel_timber, material: "aged_cedar"),
+                                 translation: [-1.7m, 0m, 0m]))
+    wall_right = ground(transform(box([2.2m, 2.5m, 18cm], bevel: joinery.bevel_timber, material: "aged_cedar"),
+                                  translation: [1.7m, 0m, 0m]))
+    lintel = transform(box([1.4m, 32cm, 22cm], bevel: joinery.bevel_timber, material: "dark_oak"),
+                       translation: [0m, 2.34m, 0m])
+
+    // Swinging shoji door leaf hinged on the left jamb
+    door_raw = ground(box([human.door_width, human.door_min, 4cm], bevel: joinery.bevel_fine, material: "shoji_paper"))
+    door_open = transform(door_raw, rotation_degrees: [0deg, 88deg, 0deg], translation: [-55cm, 0m, -45cm])
+
+    // Stone lantern prop tested for physical gravity stability
+    lantern_base = ground(transform(box([44cm, 55cm, 44cm], bevel: joinery.bevel_stone, material: "stone"),
+                                    translation: [-1.6m, 0m, 1.4m]))
+    lantern = weather(lantern_base, age: 0.45, seed: 3)
+
+    require stability(lantern) <= 2deg
+    require articulation(door_open, wall_left, pivot: [-58cm, 1m, 0m], axis: [0, 1, 0], sweep: -80deg) <= 0.1mm3
+    require playable(from: [0m, 0m, 2.0m], to: [0m, 0m, -2.0m]) <= 12cm
+    require style_compliance() <= 0
+    require budget(triangles) <= 24000
+
+    show floor_slab, wall_left, wall_right, lintel, door_open, lantern
+    inspect pbr clay sockets wireframe
+}

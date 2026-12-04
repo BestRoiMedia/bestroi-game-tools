@@ -1,0 +1,425 @@
+FORGE ANATOMY MATHEMATICS CONTRACT — FANA 0.1
+STATUS: IMPLEMENTATION PROPOSAL FOR GEMINI. NO ANATOMY SOLVER IMPLEMENTED BY THIS PACKAGE.
+AUTHORING TARGET: agents; native C++20/23 + Metal; continuous polygon-free geometry.
+
+0. GEMINI: START HERE
+Build an anatomy compiler, not a generator that piles ellipsoids into a human.
+Use the supplied atlas as an index of regions and relationships. Build the actual
+geometry from typed measurements, curves, fields, constraints and anatomical frames.
+The new whole-body image is an inferred design, not a body scan of our samurai.
+registry.fana enumerates construction instances. Every instance currently has
+UNBOUND evidence: the registry provides NO invented subject-specific measurements.
+Do not interpret the number of entries as a count of distinct anatomical organs.
+Some entries are functional surface patches, muscle subdivisions, or optional parts.
+The standard skeletal blueprint contains 206 named bone instances before variants.
+That is a blueprint convention, not a requirement that every person have that count.
+
+FIRST DELIVERABLE: one coherent, polygon-free, poseable adult character with an
+identity-controlled head, complete hands/feet, smooth jaw/neck and occiput/nape
+transitions, a real posterior surface, cloth fitting, and native inspection/video.
+Preserve current Forge and Gemini work; integrate through a distinct anatomy module.
+No Blender/Python/Unreal/Unity execution. Thin Objective-C++ platform bridges are OK.
+Do not declare finished likeness from parser success, math validity, or one camera.
+
+1. NON-NEGOTIABLE INTERPRETATION RULES
+- There is no secret AI cipher. FANA is a compact, explicit agent interface. A second
+  agent must reconstruct the same mathematical meaning from the grammar and units.
+- The atlas is illustrative. Its colors are categorical labels, not numerical normals,
+  distances, thickness or scan values. Its robot diagrams explain mechanisms; human
+  joints are not literal mechanical hinges, and skin must never look like assembled
+  robot parts. Generated arrow directions and numeric-looking annotations are untrusted.
+- AUTHORITATIVE CORRECTIONS TO THE IMAGE: +X = subject anatomical LEFT; +Y = UP;
+  +Z = POSTERIOR; the subject looks toward -Z. Some illustrated axes disagree.
+  d(x)>0 means outside tissue. A clearance shell is d_clear(x)=d_body(x)-c, not +c.
+  S(x)+constant is not a metric offset unless S is an actual signed-distance field.
+- Preserve the supplied samurai identity. Entire-body proportions are unmeasured;
+  expose them as declared design priors, never facts extracted from the head image.
+- Separate evidence into measured, manually_annotated, model_estimated, inferred,
+  and UNBOUND. Generated reference views remain inferred even after camera calibration.
+- Every fitted value carries units, source IDs, uncertainty, visibility and residual.
+Family instances may share one physical structure (e.g. named and indexed spinal
+joints): declare aliases/ownership; never double-apply a physical constraint.
+  Unobserved depth remains uncertain. Do not average inconsistent views into seams.
+- Skin is a continuous chart/field system over anatomy; bones and muscles are drivers,
+  not a set of hard surface balls that become the outer body by default.
+
+2. COORDINATES, TYPES, SCALE, AND CANONICAL STATE
+Use right-handed body coordinates, meters, radians, seconds, kilograms, Newtons,
+Pascals and dimensionless strain. Use explicit dimension types and source spans.
+A length cannot be supplied to an angle slot. No unitless world-coordinate literals.
+World ground: Y=0; body root is a pelvis frame with an explicit ground transform.
+Canonical neutral adult A-pose is declared in a pose record, not implicit in imports.
+Pose and shape are independent. Side suffixes L/R refer to the subject, never camera.
+Each joint has an oriented rest frame, parent transform, bind offset and DOF model.
+Root uses SE(3). Rotations use normalized quaternions or a documented exponential
+map, never ambiguous Euler triples. T_world_child=T_world_parent*T_bind*T_joint(q).
+Anatomical asymmetry is an explicit delta over a bilateral prior, not forbidden.
+
+Core typed values:
+  Length, Area, Volume, Angle, Time, Mass, Pressure, Ratio, Confidence;
+  Point3<Frame>, Direction3<Frame>, Normal3<Frame>, Transform<From,To>;
+  Curve3<Frame>, SurfaceChart<Frame>, RegionID, SocketID, EvidenceID;
+  Field<Value,Gradient,Bound>, TissueState, PoseState, Observation, Material.
+No conversion from chart UV or image UV to world coordinates without an explicit
+camera/chart transform and confidence. Normals transform by inverse-transpose.
+
+Subject parameters, all independent of color/material:
+height; crown/chin/skull dimensions; face asymmetry; neck length/circumference;
+shoulder breadth/slope; ribcage width/depth/length; waist and pelvis dimensions;
+clavicle/scapula placement; arm/forearm/hand lengths; upper/lower leg/foot lengths;
+limb girths and cross-sections; posture; muscle activation and rest volume;
+subcutaneous-fat distribution; skin thickness/age/detail; joint-specific ranges;
+digit lengths, palm breadth, arch shape, nail shapes; declared optional anatomy.
+Defaults must be tagged design_prior and remain editable. Do not infer exact height,
+organ dimensions, skeletal ancestry, joint limits, or medical conditions from a face.
+
+3. MATHEMATICAL BUILDING BLOCKS — COMMON FAMILY CONTRACT
+Geometric families expose: value(x,t), gradient(x,t), valid domain, conservative
+bound(s), semantic region/material IDs, local-to-parent transform, bounds, named
+sockets, measurement slots, dependencies, uncertainty, and analytic or verified
+numerical derivatives. A zero level set is NOT automatically a distance function.
+Constraint families expose residuals/Jacobians rather than fake surface fields;
+attachment_socket exposes a frame and contact/sliding conditions. No renderable
+geometry is implied for a joint, route controller, optical aperture or constraint.
+
+3.1 Closed section loft / bone_volume / organ_volume
+Let c(s) be a C2 cubic B-spline center curve, s in [0,1]. Use parallel-transport
+frames e1(s),e2(s),t(s); avoid Frenet singularities at straight sections.
+A periodic positive cross-section is:
+  r(s,theta)=r_ref(s)*exp(a0(s)+SUM[k=1..K](ak(s)cos(k*theta)+bk(s)sin(k*theta))).
+  P(s,theta)=c(s)+r(s,theta)*(cos(theta)e1(s)+sin(theta)e2(s)).
+r_ref is a positive length scale; ak and bk are dimensionless spline coefficients.
+K is bounded and stated (start 4; refine locally only if evidence supports it).
+Use controlled polar charts only for star-shaped sections; use multi-chart patches
+for non-star-shaped regions. Caps have prescribed tangent/curvature conditions;
+no accidentally open ends or collapsed rings. Estimate signed distance by a bounded
+closest-surface solve plus an inside predicate. Certify bounds used for tracing.
+Do not pretend the raw radial residual equals Euclidean distance.
+Bone variants add a cortical shell, marrow domain and explicit articular charts.
+Organ variants add a declared lobed chart graph; internals are optional visual/
+collision domains, not a claim of physiologic or diagnostic simulation.
+
+3.2 Surface patch / skin_chart / ear_patch / routing_surface
+P(u,v)=SUM[i,j] Ni,p(u) Nj,q(v) Cij, with trim loops and a bounded parameter domain.
+Bicubic is a starting basis; adaptive hierarchical charts may refine detail.
+Neighbors share a seam map phi and position:
+  Pa(u_edge)=Pb(phi(u_edge)).
+Match tangent planes (G1) for smooth joins; enforce actual C1 derivatives only where
+chart parameterizations support it. Preserve creases and openings deliberately.
+Construct a closed tissue boundary from the chart complex before claiming volume.
+Inside/outside and normal orientation must agree across seams. Chart blending may
+not erase the mouth seam, nostril apertures, eyelid edges or ear conchal cavities.
+
+3.3 Sphere / eye_layer / eyelid_band
+Eyeball: sphere or fitted ellipsoidal globe, attached rigidly to the orbital frame.
+Cornea is a separate refractive cap; iris an annular optical surface; pupil an
+APERTURE, not a black ball; sclera, lens and chambers are distinct optional layers.
+For a spherical globe, lid contact curve C(t)=o+R*normalize(v(t)); curved lid bands
+extend along a controlled tangent direction with nonnegative thickness.
+Upper/lower lids share canthus anchors and a closure/contact constraint, not copies
+of a generic slit. Project contact bands onto the actual globe/cornea when needed.
+Rest clearance, blink closure and collision tolerances are explicitly measured.
+The eyeball must not protrude through skin outside the palpebral opening.
+
+3.4 Swept tube / branching_tube / routed_tendon / strand_field
+Use a centerline c(s), positive section radii, transported frames, bounded twist,
+and prescribed endpoint sockets. Define branch junctions explicitly. A min of
+variable-radius sphere fields may be a useful bound, but is not an exact SDF in all
+regions; track the distinction. Closest-point searches must not jump branches.
+Tendons are tension-dominant routed curves/bundles with sliding contacts and pulley
+surfaces; solve their routes against bone/sheath obstacles. Skin creases are not
+open cracks. Hair is a follicle-anchored elastic-rod field with deterministic density
+and seed, not a solid helmet. Fiber counts/LOD are budgets, never unbounded expansion.
+
+3.5 Muscle bundle / tension_constraint / cartilage_layer
+A muscle has named origin/insertion patches, fascicle directions, belly cross-
+sections, rest volume, tendon paths and activation. Attachment names alone do not
+locate them: bind them to measured bone/chart landmarks or fail the binding check.
+For uniform cylindrical stretch lambda, r=r0/sqrt(lambda) is an INITIAL model;
+it is NOT proof that an arbitrary curved/deformed muscle conserves volume.
+For general deformation Phi(X,t), F=dPhi/dX, enforce det(F)>0 and measure
+  V(t)=integral_reference det(F) dV0,
+with a near-incompressibility constraint or constitutive solve. Measure its error.
+Ligaments use slack-length and tension-only strain curves, not rigid rods. Cartilage
+is a finite-thickness compliant layer attached to an articular parent surface.
+Use robust numerical volume integration; do not report exact conservation from an
+approximate radius rule. Require constitutive parameters and provenance.
+
+3.6 Nail / tooth / crease / bounded_detail / layer_shell
+Nails: curved thin plates over a named distal nail bed, proximal fold and free edge.
+Teeth: per-socket crowns/roots with layered enamel/dentin and explicit presence flags;
+the default adult dental BLUEPRINT can hold up to 32 slots, with absences/variants.
+Creases/fine skin relief: material-coordinate displacement h(u,v) with amplitude,
+bandwidth and gradient bounds; prevent folded normals and silhouette damage.
+Texture color, pores, aging and specularity cannot conceal a failed base geometry.
+For a true distance field, an offset level d(x)=h defines a shell; if the source is
+only a generic field, re-distance or solve the explicit closest-surface offset.
+Thin shells require real thickness/collision handling, not arbitrary expanded
+appearance thickness that changes the character's measurements.
+
+3.7 Attachment sockets / garment_shell
+A socket stores parent chart/curve, local parameter, oriented basis, allowable
+sliding DOF, contact normal and semantic purpose. Place weapons/clothes by sockets.
+Do not store a hand grip as an unrelated world XYZ or mirror transforms with
+negative determinant. Regions expose bounds for inspection and fit.
+Garments are described below; fitting and cloth dynamics are separate solves.
+
+4. REGION CATALOG AND OBLIGATORY DISTINCTIONS
+The searchable registry is the explicit instance inventory. Family templates above
+supply the mathematical representation, required inputs and checks. No feature may
+silently inherit a guessed location simply because its name is known.
+
+HEAD AND FACE: scalp/frontal/temporal/parietal/occipital charts; forehead/glabella;
+orbital rims, brow pads, upper/lower lids, canthi, tear margin; globe/cornea/iris/
+pupil; bridge/tip/alar wings/columella/nostril cavities; philtrum, two lips,
+commissures, oral seam and cavity; teeth/gums/palate/tongue; cheek/zygomatic pads;
+chin, mandibular border/angles and under-chin; both anterior and posterior ears,
+helix, antihelix branches, concha subdivisions, tragus/antitragus/lobule, canal;
+throat and posterior nape. Head identity parameters must survive any body refit.
+Orbital support, nasal cartilage, jaw articulation, fat pads and facial activation
+are distinct from the external skin charts. Wrinkles follow deformation and age
+parameters rather than replacing facial anatomy with painted grooves.
+
+NECK/TRUNK: skull-neck attachment, jaw/throat setback, posterior skull/nape sweep;
+SCM/scalene/trapezius envelopes; clavicles, suprasternal notch, shoulder slope;
+ribcage, sternum, pectoral surfaces, scapular glide, spine/lumbar curve; abdominal
+wall, navel, flank, waist/obi; pelvic basin, iliac crests, sacrum, groin, gluteal
+mass/fold and perineal bridge. Declared body variants are optional charts with
+separate parameters; their absence is explicit, never an untracked missing region.
+
+UPPER LIMBS: clavicle/scapula/humerus coupling; deltoid envelope; upper-arm flexor/
+extensor groups; elbow prominences/creases; radius/ulna separation and forearm
+pronation/supination; wrist carpal frame; palm arch, thenar/hypothenar pads, dorsum,
+webs, knuckle rows, five independently articulated digits and nails on each hand.
+Thumb has two phalanges, other fingers three in the standard blueprint. Thumb
+opposition is a coupled saddle/rotational mechanism, not a copied finger hinge.
+Digital flexor/extensor tendon paths, pulleys and pads matter to sword grasp.
+
+LOWER LIMBS: pelvis/femoral head/neck; gluteal and thigh compartments; patella and
+knee articular/contact path; tibia/fibula, popliteal region, calf and shin; Achilles;
+malleoli, talocrural and subtalar articulation; heel, medial/lateral arches,
+metatarsal heads/forefoot pads, five toe chains and nails per foot. Great toe has
+two phalanges, other toes three in the standard blueprint. Heel/forefoot support
+must emerge from fitted surfaces and loads, not a flat visual disk.
+
+INTERNAL/DETAIL LAYERS: canonical skeleton, cartilage, tendons, ligaments, fascia,
+adipose, skin layers and bounded detail are represented separately. Named major
+organs, neurovascular trees and variants are optional extension domains, with
+UNBOUND dimensions until explicitly supplied. Registry muscle entries include
+functional subdivisions and grouped families: subdivide intercostals, spinal
+bundles, skin cells or vascular branches procedurally when the asset requires it.
+This is an extensible game-construction inventory, not an exhaustive cell-level
+or clinical model. Never describe unimplemented internals as simulated anatomy.
+
+5. LANDMARKS, JOINTS, AND POSE — NO FLOATING PARTS
+Required landmark classes: bone endpoints/prominences, articular centers/surfaces,
+muscle attachments, chart seam boundaries, cavity rims, tendon routing contacts,
+foot/hand contact patches, skin/garment sockets. Use named features and frames.
+
+Skeleton: parented rigid domains + constrained articulation; represent closed loops
+(scapula/clavicle/thorax; paired forearm bones) with a constraint solve, not impossible
+tree offsets. Joint parameters are fitted per subject/profile, not universal limits.
+Spine: distributed segment transforms and deformable disc interfaces.
+Jaw: coupled rotation/translation with condylar paths, not a chin ball joint.
+Shoulder: sternoclavicular/acromioclavicular/glenohumeral motion plus scapular glide;
+no fixed universal scapulohumeral ratio. Prevent scapula cutting through ribcage.
+Elbow/forearm: flexion plus coupled radius/ulna rotation, not twisting the whole
+forearm rigidly through its skin. Wrist and tendon routing follow their frames.
+Hip/knee: articular surfaces, coupled knee rolling/sliding and patella tracking;
+no single ideal hinge claimed as full anatomy. Ankle/subtalar and midfoot separate.
+Hand/foot: explicit digit chains; pad contacts and nail rigid domains stay attached.
+Use SE(3) transforms, swing/twist or joint-specific coordinates. Bind limits and
+couplings to measured/inferred sources. Do not hardcode a single range for all people.
+
+6. CONTINUOUS 4D TISSUE AND FIELD EVALUATION
+Rest material coordinate X maps to current x=Phi(X,t). Use S_t(x)=S_0(Phi^-1(x,t))
+where the inverse exists. Gradient is J_Phi^-T times the rest gradient; renormalize
+for shading. Warped fields generally cease to be metric distance fields.
+Muscle activation, fat, skin sliding, joint motion and contact jointly drive Phi.
+Use conservative bounds on deformation derivatives for ray tracing and collisions.
+A sampled positive Jacobian is a diagnostic, not a global invertibility proof.
+Guard optimization steps with constraints/line search and report unresolved regions.
+
+GPU: native Metal field/chart evaluation and differentiation, region/material IDs,
+bounded raymarching/analytic intersections, sparse distance caches and cloth/contact.
+CPU: deterministic parse, typed DAG, dependency tracking, constraint scheduling,
+reference fitting orchestration and double-precision validation where needed.
+All production surface output remains implicit/chart based; no mandatory marching
+cubes, triangulation, imported mannequin mesh, hidden mesh fallback or vertex skinning.
+Particles/quadrature samples for simulation do not make the rendered surface a mesh.
+An optional mesh exporter must be explicitly separate and never the claimed core.
+
+For a scalar field with certified Lipschitz upper bound L in the step domain, an
+outside conservative distance bound is S/L; clamp the step to that domain and use a
+safety factor. Local gradient magnitude at one point is NOT a global bound. CSG,
+blends, displacement and inverse warps require propagated/recomputed bounds.
+Thin lids, lips, nails and cloth need adaptive bounds/refinement; do not march through
+them. GPU allocation limits, non-finite values and expired caches are hard errors.
+
+7. IDENTIFICATION AND REFERENCE RECONSTRUCTION
+Use one shared shape across calibrated views. Fit cameras and shape in separate
+stages, with robust observation losses and uncertainty-aware weights:
+E = w_sil E_sil + w_landmark E_landmark + w_depth E_depth + w_normal E_normal
+    + w_shape_prior E_prior + w_contact E_contact + w_strain E_strain.
+Every term must declare units and normalization before combining losses.
+Use visible, non-occluded evidence only. Landmark reprojection error alone does not
+prove the final surface is accurate. Probe the actual field and evaluate silhouettes,
+normal errors, contacts and held-out views independently from the fitted annotations.
+Depth and normals inferred by models must be calibrated and validated. Generated
+RGB atlas colors must never be decoded as a numerical target normal/depth map.
+
+Coverage required before full-body visual approval:
+head front/L/R/back/top/under-jaw, close eyes/mouth/nose/ears;
+body front/L/R/back and useful obliques; hands palm/dorsal/edge + open/grasp;
+feet dorsal/plantar/medial/lateral + grounded pose; bent/straight elbows and knees;
+neck/scapula/axilla/groin/popliteal transitions during motion.
+Some can start as declared priors, but missing measured/inferred regions must remain
+listed. A view named 'back' with a front-facing camera does not satisfy rear coverage.
+Keep observed vs newly generated posterior designs distinct. Missing coverage is not
+silently filled with arbitrary anatomy and called a match.
+
+8. CLOTHING CONSTRUCTION AND COLLISION
+Expose collars, clavicle/shoulder, axilla, waist/obi, hip, cuff, ankle, palm grip and
+sole sockets. Measure circumferences along named chart loops. Expose geodesic paths,
+section curves, region bounds and clearance queries to agents.
+Tight garment initialization: d_body(x)=c, so d_clear(x)=d_body(x)-c for true SDFs.
+Loose garments: build actual material rest panels/seams/grain/ease, then solve drape.
+A body offset alone cannot produce a kimono, hakama or loose sleeve correctly.
+Parameters: thickness, density, warp/weft stretch, shear, bending, friction, damping,
+rest lengths, seam topology, layering order, pressure/compliance, pin/sliding rules.
+Validate units and constitutive parameters. Use chart/rod/shell dynamics with contact;
+collision thickness and visible thickness are separate recorded quantities.
+No-penetration inequality d_obstacle(x)>=clearance is enforced only for declared
+noncontact separation. Physical cloth contact uses complementarity/contact forces;
+loose cloth is not constrained to a fixed offset everywhere. Layered garments must
+collide with each other as well as the character and weapon.
+Rigid armor uses articulated sockets, straps and clearance, not cloth stretch.
+Body parameter edits invalidate dependent garment fits; preserve pattern style/ease.
+Test overhead guard, two-handed grip, crouch, lunge, turn, kneel and grounded death.
+Simulation/motion claims require actual native captures at gameplay and close-up scale.
+
+9. AGENT OPERATIONS, IMMUTABILITY, AND PERSISTENCE
+FANA authoring changes typed semantic parameters and relationships, not raw guessed
+world coordinates. The registry does not itself contain a measured body recipe.
+Gemini should implement the registry schema and an executable recipe layer separately.
+
+Proposed REGISTRY syntax (exact grammar, independent of existing Forge grammar):
+registry = 'FANA_REGISTRY' version ';' { feature } ;
+feature = 'feature' path ':' family '{'
+          'frame' path ';' 'inputs' '[' path {',' path} ']' ';'
+          'tier' identifier ';' 'evidence' identifier ';' '}' ;
+path = identifier {'.' (identifier | unsigned_integer)} ;
+unsigned_integer = digit+ ;
+identifier = [A-Za-z_][A-Za-z0-9_]* ;
+family = identifier ;
+digit = [0-9] ;
+version = digit+ '.' digit+ ;
+Families are the enumerated family contracts in this document. Evidence must be a
+known enum. Identifiers are case sensitive; duplicate IDs fail. Unresolved mandatory\nbindings fail subject instantiation; registry parsing retains declared UNBOUND slots.
+All generated registry inputs are currently unresolved measurement slots by design.
+A successful registry parse is not successful subject instantiation.
+
+Proposed EXECUTABLE recipe capabilities, to be designed/versioned by Gemini:
+  subject(shape_priors, reference_set, presence_flags)
+  bind_landmark(id, chart_or_bone, evidence, covariance)
+  construct(region_id, family, typed_parameters, attachments)
+  stitch(chart_a, chart_b, seam_map, continuity, tolerance)
+  preserve(region_ids, measurement_invariants)
+  pose(joint_id, coordinate, typed_value)
+  solve(active_parameters, observations, constraints, budget)
+  inspect(views, diagnostic_modes, crop_regions, evidence_overlay)
+  measure(id, query); assert(predicate, tolerance); diff(recipe_a, recipe_b)
+  fit_garment(pattern, sockets, ease, material, collision_layers)
+  capture(sequence, cameras, simulation_dt, output_fps, codec)
+These are semantic signatures, not claims that current Forge accepts this syntax.
+
+Every edit is a transaction over an immutable typed DAG. Hash recipe + source assets
++ solver version + tolerances + seed; cache per node. Invalidate only dependent nodes.
+Return changed regions, measurements before/after, active constraints, residuals,
+uncertain/unbound slots and native evidence paths. Save replayable rest shape and
+pose/material state; do not keep the only copy in a process-memory mesh map.
+
+Example agent intent: widen mandibular angles by a measured delta while protecting
+orbital landmarks, lip seam and ear attachments; resolve jaw/neck continuity; refit
+collar and sleeves; render front/profile/back/under-jaw; reject constraint failures.
+The solver handles dependent spatial math. No decorative private glyphs or human GUI
+steps are needed. Each family must expose its real editable degrees of freedom.
+
+10. DIAGNOSTIC 'EYES', MEASUREMENT, AND NATIVE VIDEO
+One inspect request produces auto-framed canonical contact sheets, region crops and
+machine reports. Modes: clay, true computed object-space normal, signed distance,
+region IDs, material IDs, curvature, thickness, strain, joint frames, attachments,
+contact distance, silhouette overlays, cross-sections, uncertainty and cache status.
+Each image includes source camera/units; overlays must not hide geometry failures.
+Grounding, contact and interpenetration reports operate on actual final fields,
+not only anchors or the shape used before a deformation. Report sampling resolution
+and error bounds; sampled tests never imply an analytic guarantee.
+
+Capture real renderer frames through native AVFoundation/VideoToolbox, including
+camera tracks, focus distance, exposure and optional shutters/time mapping.
+Separate world/simulation time from camera slow motion; fixed simulation stepping
+and substeps prevent a slowed camera from changing physics. Deterministic capture
+must replay from a saved seed/state. Orbit, cutscene and motion examples cannot be
+substituted with generated still images or a projected portrait plane.
+
+11. ACCEPTANCE GATES FOR GEMINI — STAGED, MEASURABLE, VISUALLY CHECKED
+G0 Registry/parser: unique IDs, dimensional typing, family validation, missing input
+errors; eight front/detail panels report rear_missing; mismatched back pose fails
+coverage. All optional/absent features declared, never silently dropped.
+G1 Fields: independent analytic primitives, exact/approx distance distinction,
+normal orientation, conservative tracing and bounded closest-point errors; no
+hidden triangles. Test mirrored frames without negative determinant.
+G2 Head: all canonical views including rear; separate mandible/neck and occiput/nape;
+lid/globe contact, clean nose/lip/ear interiors; neutral/blink/jaw-open captures.
+Tests on source annotations alone do not pass likeness. Hold out at least one view.
+G3 Body: metric proportions from declared priors/evidence; continuous external skin;
+5 digits per hand, 5 toes per foot, correct standard phalange chains; nails attached;
+no detached limbs, tissue folds, floating feet or accidental cavity closure.
+G4 Pose/tissue: rigid bone lengths conserved; joints/articular contact valid; muscle
+volume measured against declared error budget; no inverted deformation cells;
+visual checks of scapula, forearm twist, knee/patella, grip and foot support.
+G5 Cloth: pattern/ease preserved across body variants; layered contacts, no leaks in
+attack poses; rigid armor remains rigid. Do not test only static A-pose.
+G6 Video/integration: native character animation and camera sequences; held-out poses,
+gameplay + close-up footage; settled ground contacts. Report observed failures.
+
+Tolerance budgets are configurable and scale aware. Initial engineering targets
+may use 0.1 mm analytic primitive tests, 0.5 mm eyelid/contact checks and 2 mm broad
+cloth nonpenetration checks, but these are PROPOSED TARGETS, not measured results or
+universal anatomy constants. Declare resolution/bounds and tighten where visible.
+A sampled clearance PASS at low resolution cannot approve thin eyelids or cloth.
+
+12. WHAT GEMINI SHOULD BUILD FIRST
+1. Typed registry/recipe compiler and named anatomical frames/sockets.
+2. Closed loft + chart stitch + cavity + spherical-contact lid families, with
+   analytic/verified derivatives, distance bounds and CPU/GPU parity tests.
+3. One identity-controlled head that passes all canonical views, then full rest body.
+4. Constraint-driven articulation, muscle/tendon deformation and continuous skin.
+5. Hand grip/foot support and garment pattern/drape/collision interfaces.
+6. Deterministic inspection, cacheable recipes, native camera/video and engine adapter.
+Do not start with thousands of generic region primitives and hope smooth union
+creates realistic anatomy. Do not overwrite current Forge while implementing this.
+Milestone outputs include source recipe, unresolved evidence list, measured reports,
+actual native multiview images/video and a candid capability/limitation statement.
+
+13. SOURCES, NOMENCLATURE, AND ASSET PROVENANCE
+General anatomical naming reference: IFAA/FIPAT Terminologia Anatomica:
+https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/
+Bone family organization / standard hand and foot chains:
+https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb
+https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb
+Major shoulder/upper-limb muscle grouping:
+https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
+These support nomenclature/grouping, not the proposed solver or invented subject
+measurements. Do not copy plates or whole source texts. The math/API design is an
+engineering proposal; exact anatomy bindings require validated landmarks.
+
+references.tsv lists all nine included generated head/detail source images, with
+explicit inferred provenance. No body scan or measured body photo is included.
+
+Assets: assets/head-atlas.png copies the user-referenced Desktop/ai-reflect.png.
+assets/whole-body-atlas.png is one newly generated illustrative body construction
+sheet. Imagegen calls for this job: TWO attempts, ONE output, ONE blocked. The
+blocked call's billable status is not returned. Zero paid judge/Tripo calls.
+Prompts and generation record accompany the atlas. No new character engine was
+implemented or existing Gemini engine work changed by this handoff package.

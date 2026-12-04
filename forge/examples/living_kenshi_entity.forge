@@ -1,0 +1,89 @@
+asset living_kenshi_entity {
+    tags "character", "bio_entity", "samurai", "volumetric", "4d_anatomy", "sculpted"
+
+    material tamahagane_steel {
+        substrate "forged_steel"
+        pattern "damascus"
+        scale 16.0
+        bump 0.018
+        seam_wear 0.24
+        cavity_patina 0.20
+        roughness 0.20
+        metallic 0.96
+    }
+
+    anatomy kenshi_sculpt {
+        eyelids 0.35
+        lips 0.28
+        cheekbones 0.48
+        nose 0.34
+        jaw 0.36
+        ears 0.25
+        fingers 0.68
+        muscle_tone 0.65
+        subcutaneous_fat 0.20
+        protected_regions ["eyes", "grip", "joints", "soles"]
+    }
+
+    atmosphere {
+        preset "shrine_incense"
+        density 0.12
+        height_falloff 0.36
+        anisotropy 0.82
+        plume [0.35, 1.5]
+        gi_bounces 1
+        sun_direction [-0.34, 0.52, 0.78]
+        sun_kelvin 3600
+        contrast 4.6
+        rim_separation 0.30
+        bloom 0.26
+    }
+
+    // Cracked granite dojo stage
+    stage = ground(displace(box([2.4m, 14cm, 2.2m], bevel: 10mm, material: "granite"),
+                            field: "cellular_cracks", amplitude: 3.5mm, frequency: 5.0, seed: 23))
+
+    // Topology-locked 4D Living Entity: sculpted eyelids/lips/cheekbones/ears + 10 articulated
+    // fingers + seamed/obi-cinched gi_hakama + groomed windswept strand clumps
+    kenshi_raw = bio_entity(
+        height: 1.78m,
+        build: 0.56,
+        pose: "guard",
+        exertion: 0.45,
+        anatomy: kenshi_sculpt,
+        gaze_target: [-0.30m, 1.68m, -2.40m],
+        garment: "gi_hakama",
+        garment_material: "indigo_linen",
+        seam_relief: 3mm,
+        obi_tension: 0.68,
+        hair: "windswept",
+        hair_material: "hair_melanin",
+        hair_density: 1.20,
+        hair_direction: [0.22, -0.34, 0.91],
+        wind: [0.42, 0.0, 0.68],
+        time: 0.18s
+    )
+    kenshi = ground(kenshi_raw, floor: 14cm)
+
+    // Folded-steel katana with diamond tsuka-ito grip wrap mounted flush to kenshi.node.RightHand
+    tsuka = displace(box([3.0cm, 26cm, 2.2cm], bevel: 4mm, material: "lacquered_wood"),
+                     field: "tsuka_wrap", amplitude: 2.5mm, frequency: 22.0)
+    tsuba = transform(box([7.8cm, 0.8cm, 6.8cm], bevel: 2mm, material: "bronze"),
+                      translation: [0cm, 13.4cm, 0cm])
+    nagasa = transform(box([2.8cm, 74cm, 0.7cm], bevel: 1.5mm, material: "tamahagane_steel"),
+                       translation: [0cm, 50.8cm, 0cm])
+    sword_solid = union(tsuka, tsuba, nagasa)
+    sword_with_grip = socket(sword_solid, name: "grip", from: "center",
+                             offset: [0cm, -34cm, 0cm], normal: [0, -1, 0], tangent: [0, 0, -1])
+    mount sword_with_grip.grip -> kenshi.node.RightHand flush as katana
+
+    require grounding(stage) <= 1mm
+    require bio_plausibility(kenshi_raw) <= 0
+    require contact(katana.grip, kenshi.node.RightHand) <= 1mm
+    require pbr_valid() <= 0
+    require lighting_quality() <= 0
+
+    show stage, kenshi, katana
+    inspect review cinematic sockets perceive
+    capture animation duration: 1.0s fps: 12 loop: true
+}

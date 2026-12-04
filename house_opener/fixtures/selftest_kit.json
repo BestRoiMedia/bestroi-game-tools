@@ -1,0 +1,17 @@
+{
+ "_doc": "Selftest kit: prop names that exist in no pack, so every prop is a sized placeholder box (no bought content).",
+ "name": "selftest", "wear": null, "max_prop_tris": 2000,
+ "materials": {"wall": "HO_Wall", "floor": "HO_Floor", "ceiling": "HO_Ceiling", "trim": "HO_Trim"},
+ "rooms": {
+  "living": [{"prop": "ST_Sofa", "size": [2.0, 0.9, 0.9], "place": "wall", "prefer": "center", "hide": true},
+             {"prop": "ST_Table", "size": [1.0, 0.6, 0.45], "place": "center", "loot": true},
+             {"prop": "ST_Shelf", "size": [1.0, 0.4, 1.8], "place": "wall", "prefer": "corner", "loot": true},
+             {"prop": "ST_Lamp", "size": [0.3, 0.3, 0.2], "place": "ceiling"}],
+  "kitchen": [{"prop": "ST_Counter", "size": [1.0, 0.6, 0.95], "place": "wall", "loot": true, "count": 2},
+              {"prop": "ST_Fridge", "size": [0.8, 0.7, 1.8], "place": "wall", "prefer": "corner", "hide": true}],
+  "bedroom": [{"prop": "ST_Bed", "size": [1.4, 2.0, 0.6], "place": "wall", "prefer": "center", "hide": true},
+              {"prop": "ST_Dresser", "size": [1.0, 0.5, 1.0], "place": "wall", "loot": true}],
+  "bath": [{"prop": "ST_Tub", "size": [1.7, 0.8, 0.6], "place": "wall", "prefer": "corner", "hide": true}],
+  "hall": [], "garage": [], "storage": [{"prop": "ST_Box", "size": [0.6, 0.6, 0.6], "place": "wall", "count": 2}]
+ }
+}

@@ -1,0 +1,9 @@
+asset eroded_granite {
+    role "environment"
+    param detail = 20mm
+    source = stone([1m, 70cm, 80cm], seed: 227, detail: detail, weathering: 0.9)
+    rock = ground(source)
+    require budget(triangles) <= 60000
+    show rock
+    inspect clay sockets
+}

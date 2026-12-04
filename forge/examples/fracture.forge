@@ -1,0 +1,12 @@
+asset cedar_cut {
+    blank = box([24cm, 180cm, 24cm], bevel: 4mm, material: "aged_cedar")
+    upright = ground(blank)
+    post = destructible(upright, strength: 80)
+    upper = cut(post, normal: [0, 1, 0], offset: 90cm, side: "positive")
+    lower = cut(post, normal: [0, 1, 0], offset: 90cm, side: "negative")
+    require grounding(lower) <= 0.1mm
+    require contact(upper.bottom, lower.top) <= 0.1mm
+    show upper, lower
+    inspect clay sockets slice
+    capture fracture duration: 2s fps: 24
+}

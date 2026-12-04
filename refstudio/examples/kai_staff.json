@@ -1,0 +1,10 @@
+{"body":{"gender":0.0,"age":0.45,"muscle":0.55,"weight":0.4,"proportions":0.7},
+ "props":{"staff":{"a":[-0.8,-0.25,1.644],"b":[0.85,-0.25,0.438],"radius":0.016,"color":[0.62,0.16,0.18]}},
+ "pose":{"root":{"move":[0,0,-0.13]},"spine":[6,0,0],
+  "legs":{"L":{"ankle":[0.40,-0.20,0.075],"knee_hint":[0.25,-1,0.1],"toe_yaw":-15},"R":{"ankle":[-0.36,0.24,0.075],"knee_hint":[-0.3,-1,0.1],"toe_yaw":25}}},
+ "grips":[{"hand":"R","prop":"staff","at":0.352,"thumb_toward":"a","back":[-0.417,-0.707,-0.571],"elbow_hint":[-0.7,0.2,-1]},
+          {"hand":"L","prop":"staff","at":0.667,"thumb_toward":"a","back":[0.417,-0.707,0.571],"elbow_hint":[1,0.1,-0.5]}],
+ "views":[{"name":"front","yaw":0,"pitch":0,"frame":"full","expect_facing":"front"},
+          {"name":"three_quarter","yaw":30,"pitch":0,"frame":"full","expect_facing":"three_quarter"},
+          {"name":"hand_R","yaw":0,"pitch":0,"frame":"hand.R","size":[700,700]},
+          {"name":"hand_L","yaw":0,"pitch":0,"frame":"hand.L","size":[700,700]}]}

@@ -1,0 +1,28 @@
+asset quadruped_wolf_shrine {
+    tags "creature", "quadruped", "wolf", "drape", "cloth"
+
+    torso = transform(box([26cm, 26cm, 74cm], bevel: 12mm, material: "dark_oak"), translation: [0m, 48cm, 0m])
+    neck_head = transform(box([20cm, 22cm, 26cm], bevel: 10mm, material: "dark_oak"), translation: [0m, 62cm, -45cm])
+    snout = transform(box([12cm, 11cm, 16cm], bevel: 6mm, material: "dark_oak"), translation: [0m, 58cm, -62cm])
+    tail = transform(box([8cm, 8cm, 34cm], bevel: 6mm, material: "dark_oak"), translation: [0m, 52cm, 50cm])
+    fl = ground(transform(box([9cm, 48cm, 9cm], bevel: 6mm, material: "iron"), translation: [11cm, 0m, -27cm]))
+    fr = ground(transform(box([9cm, 48cm, 9cm], bevel: 6mm, material: "iron"), translation: [-11cm, 0m, -27cm]))
+    bl = ground(transform(box([10cm, 48cm, 10cm], bevel: 6mm, material: "iron"), translation: [11cm, 0m, 27cm]))
+    br = ground(transform(box([10cm, 48cm, 10cm], bevel: 6mm, material: "iron"), translation: [-11cm, 0m, 27cm]))
+    wolf_body = union(torso, neck_head, snout, tail, fl, fr, bl, br)
+
+    wolf_rig = auto_rig(wolf_body, archetype: "auto")
+    wolf = gait(wolf_rig, style: "trot", speed: 2.4, duration: 1.0s, time: 0.25s, loop: true)
+
+    altar = transform(ground(box([52cm, 58cm, 52cm], bevel: 8mm, material: "granite")), translation: [95cm, 0m, 0m])
+    cloth_raw = transform(box([92cm, 12mm, 92cm], bevel: 2mm, material: "cloth"), translation: [95cm, 59cm, 0m])
+    altar_cloth = drape(cloth_raw, collider: altar, pin: "center", duration: 0.8s, damping: 0.28)
+
+    require rig_integrity(wolf_rig) <= 0
+    require motion_quality(wolf) <= 2mm
+    require drape_quality(altar_cloth) <= 4mm
+    require pbr_valid() <= 0
+
+    show wolf, altar, altar_cloth
+    inspect pbr sockets
+}

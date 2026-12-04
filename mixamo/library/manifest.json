@@ -1,0 +1,1459 @@
+{
+  "clips": {
+    "haint_attack_bite_ground.fbx": {
+      "bytes": 524496,
+      "character": "X Bot",
+      "file": "haint_attack_bite_ground.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_attack_bite_ground.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 71,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.411,
+          0.455
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9cc2349",
+      "sha256": "6c6a36372fc07d050e1c679d0b58b720dc2eb6fb08ff01734015937f9928c4bd",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_attack_jab.fbx": {
+      "bytes": 365088,
+      "character": "X Bot",
+      "file": "haint_attack_jab.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_attack_jab.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 32,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.886,
+          0.981
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c67f8b",
+      "sha256": "ffd47a7e9d02cbda14a471665a8ae92aa0d05b08231d53aaf7d1ddb860b29c9c",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_attack_overhead.fbx": {
+      "bytes": 683488,
+      "character": "X Bot",
+      "file": "haint_attack_overhead.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_attack_overhead.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 140,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.807,
+          0.977
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c713dd",
+      "sha256": "cafc6646f02e9935c354e3c14341917a2fb878c45ade3f897231e20aa24d15f6",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_attack_punch.fbx": {
+      "bytes": 624144,
+      "character": "X Bot",
+      "file": "haint_attack_punch.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_attack_punch.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 116,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.735,
+          0.944
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c68115",
+      "sha256": "904d5b2aeecf1b3c05eda1bcbc534d9cc333abb63d7e3a83f53f170c747b2db0",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_attack_swipe.fbx": {
+      "bytes": 552512,
+      "character": "X Bot",
+      "file": "haint_attack_swipe.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_attack_swipe.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 80,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.859,
+          0.984
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9cbd7ad",
+      "sha256": "4742a7acc19c98e6f8d8255c00afa8641e606f65f931c924f0bd03d07aa30c53",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_crawl.fbx": {
+      "bytes": 731936,
+      "character": "X Bot",
+      "file": "haint_crawl.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_crawl.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 155,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.085,
+          0.263
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cbee0c",
+      "sha256": "4003f7e950802791b2a8d7f09cd11fa297aa552bad3b4bb6da391ec6ec3cab2a",
+      "tags": [
+        "loop",
+        "crawl"
+      ]
+    },
+    "haint_crawl_allfours.fbx": {
+      "bytes": 338016,
+      "character": "X Bot",
+      "file": "haint_crawl_allfours.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_crawl_allfours.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 21,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.506,
+          0.565
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cca748",
+      "sha256": "66c0de87ac843c2c3e5fe5df32f9cdc88f18b68d138c4a16034f938d6b17b0fb",
+      "tags": [
+        "loop",
+        "crawl",
+        "run"
+      ]
+    },
+    "haint_crawl_low.fbx": {
+      "bytes": 525360,
+      "character": "X Bot",
+      "file": "haint_crawl_low.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_crawl_low.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 71,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.35,
+          0.428
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9ccc173",
+      "sha256": "2ba0e0183e0325b9e31f3cdc5a01e9760469c8cd45c46b78945f6183c72eeea4",
+      "tags": [
+        "loop",
+        "crawl"
+      ]
+    },
+    "haint_death_back.fbx": {
+      "bytes": 598832,
+      "character": "X Bot",
+      "file": "haint_death_back.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_death_back.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 90,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.125,
+          0.975
+        ],
+        "loop_gap_m": 1.302,
+        "mixamo_rig": true,
+        "root_travel_m": 1.055
+      },
+      "loopable": false,
+      "prefix": "c9cbda5a",
+      "sha256": "77acfd2aadc989878afce45cf95689dba5df9a5d1250fcf8c8fc033f77192d90",
+      "tags": [
+        "death"
+      ]
+    },
+    "haint_death_forward.fbx": {
+      "bytes": 640416,
+      "character": "X Bot",
+      "file": "haint_death_forward.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_death_forward.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 101,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.088,
+          0.99
+        ],
+        "loop_gap_m": 1.496,
+        "mixamo_rig": true,
+        "root_travel_m": 1.229
+      },
+      "loopable": false,
+      "prefix": "c9cc240a",
+      "sha256": "c1099741b481fce517d87ddbb7b9ae5e67d0ce876fb9cf2568a7fcdd3463ce41",
+      "tags": [
+        "death"
+      ]
+    },
+    "haint_death_mutant.fbx": {
+      "bytes": 677584,
+      "character": "X Bot",
+      "file": "haint_death_mutant.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_death_mutant.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 139,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.155,
+          0.913
+        ],
+        "loop_gap_m": 1.218,
+        "mixamo_rig": true,
+        "root_travel_m": 0.99
+      },
+      "loopable": false,
+      "prefix": "c9c93d98",
+      "sha256": "48c3dbc356c40313d1db7b26741979d02b973ce4fdfa3c44bc1e9e87104429c0",
+      "tags": [
+        "death"
+      ]
+    },
+    "haint_hit_flinch.fbx": {
+      "bytes": 489216,
+      "character": "X Bot",
+      "file": "haint_hit_flinch.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_hit_flinch.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 61,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.905,
+          0.985
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c68a0f",
+      "sha256": "4b23a1d14f2db594e1c450c2f605925fcba5171bf211bf5f57647b4c2b90d757",
+      "tags": [
+        "hit"
+      ]
+    },
+    "haint_hit_stumble.fbx": {
+      "bytes": 508112,
+      "character": "X Bot",
+      "file": "haint_hit_stumble.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_hit_stumble.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 66,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.893,
+          0.977
+        ],
+        "loop_gap_m": 0.741,
+        "mixamo_rig": true,
+        "root_travel_m": 0.741
+      },
+      "loopable": false,
+      "prefix": "c9c68ad5",
+      "sha256": "9069ed1c38d23b347f3bb991af2f63d89636d0d5c47cd14691db06c6d3e7e4a7",
+      "tags": [
+        "hit"
+      ]
+    },
+    "haint_idle_alert.fbx": {
+      "bytes": 647136,
+      "character": "X Bot",
+      "file": "haint_idle_alert.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_idle_alert.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 184,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.914,
+          0.935
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6726b",
+      "sha256": "4841f8425b5a43bbb0c0a57b9439d09c2eafc534ac64eba681dfc4427b3381e3",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "haint_idle_lookaround.fbx": {
+      "bytes": 582096,
+      "character": "X Bot",
+      "file": "haint_idle_lookaround.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_idle_lookaround.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 121,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.897,
+          0.91
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c67dc0",
+      "sha256": "413ea5386a4e31845325babfc5e75e29f96ac2dbcdb910340d66deaf0ee80adb",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "haint_idle_twitch.fbx": {
+      "bytes": 536688,
+      "character": "X Bot",
+      "file": "haint_idle_twitch.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_idle_twitch.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 128,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.024,
+          1.028
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6b3ad",
+      "sha256": "2b9be3d7e101bf4b242b72b8b93c5b3677bde3621f1bd4d0fc7109341f6b3fbe",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "haint_idle_twitch_upright.fbx": {
+      "bytes": 633936,
+      "character": "X Bot",
+      "file": "haint_idle_twitch_upright.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_idle_twitch_upright.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 121,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.009,
+          1.021
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6b467",
+      "sha256": "1ce5e46b1c5bef52ad2b03c79135f7ec17959120429f0fd13f5125e7234c8675",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "haint_mutant_idle.fbx": {
+      "bytes": 658816,
+      "character": "X Bot",
+      "file": "haint_mutant_idle.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_mutant_idle.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 122,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.911,
+          0.924
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c93f13",
+      "sha256": "4246b7f0c58f300359369ece5c257f33ef8d2617db43267dbd8ada6fbcfe441a",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "haint_mutant_run.fbx": {
+      "bytes": 346656,
+      "character": "X Bot",
+      "file": "haint_mutant_run.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_mutant_run.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 27,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.845,
+          1.033
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c93cdc",
+      "sha256": "902d44a6f7ae64c5499836e61d7e802d393ff7801bd0a7e4fbbd07d77616f4ff",
+      "tags": [
+        "loop",
+        "run"
+      ]
+    },
+    "haint_mutant_swipe.fbx": {
+      "bytes": 521616,
+      "character": "X Bot",
+      "file": "haint_mutant_swipe.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_mutant_swipe.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 81,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.705,
+          0.955
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c93c1d",
+      "sha256": "bca15d21c37066d8f142a7cefe66f1a2e80dcf873f8c042185572875d522826f",
+      "tags": [
+        "attack"
+      ]
+    },
+    "haint_mutant_walk.fbx": {
+      "bytes": 407936,
+      "character": "X Bot",
+      "file": "haint_mutant_walk.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_mutant_walk.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 44,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.87,
+          1.027
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c93a8c",
+      "sha256": "e601d7f60ae7b4cdc08ec233f06794f12d85ead274816028e4b2359d0506bcc0",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    },
+    "haint_roar_mutant.fbx": {
+      "bytes": 744768,
+      "character": "X Bot",
+      "file": "haint_roar_mutant.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_roar_mutant.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 163,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.78,
+          0.925
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9ccb4c2",
+      "sha256": "f51f7a2d781a4bd1703c48e1b967509cf177c1a013b4c751c63e84a393227767",
+      "tags": [
+        "tell"
+      ]
+    },
+    "haint_run_zombie.fbx": {
+      "bytes": 331536,
+      "character": "X Bot",
+      "file": "haint_run_zombie.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_run_zombie.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 25,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.848,
+          0.906
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6b0ab",
+      "sha256": "874e710b9d79e9b273a965b90876f26494e553cdfb9b326d2c474066293b9751",
+      "tags": [
+        "loop",
+        "run"
+      ]
+    },
+    "haint_run_zombie_b.fbx": {
+      "bytes": 327216,
+      "character": "X Bot",
+      "file": "haint_run_zombie_b.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_run_zombie_b.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 25,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.853,
+          0.911
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cbd905",
+      "sha256": "13980db18529448b2d417779795640a7cd1c1ea20eac73000aa39f8b8670c0cb",
+      "tags": [
+        "loop",
+        "run"
+      ]
+    },
+    "haint_scream.fbx": {
+      "bytes": 579936,
+      "character": "X Bot",
+      "file": "haint_scream.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_scream.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 85,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.678,
+          0.97
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9ccbc37",
+      "sha256": "5351cd343990a2464c843ffbbe63b65739c401b774b978636a7a966d17b7f16d",
+      "tags": [
+        "tell"
+      ]
+    },
+    "haint_walk_creep.fbx": {
+      "bytes": 589120,
+      "character": "X Bot",
+      "file": "haint_walk_creep.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_walk_creep.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 122,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.863,
+          0.969
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c61776",
+      "sha256": "2b7b3e080aa6642603d15030fe3c4b0aa9aa85298abd795ca48335e4953348fa",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    },
+    "haint_walk_zombie.fbx": {
+      "bytes": 589120,
+      "character": "X Bot",
+      "file": "haint_walk_zombie.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_walk_zombie.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 122,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.869,
+          0.975
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cbd4d9",
+      "sha256": "b2dafb2a9542ab497d8142515d29c6b28c8b0c6c0b35b76b8be0c4b3b2155f6d",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    },
+    "haint_walk_zombie_b.fbx": {
+      "bytes": 386624,
+      "character": "X Bot",
+      "file": "haint_walk_zombie_b.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/haint_walk_zombie_b.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 47,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.862,
+          0.98
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c60315",
+      "sha256": "17953df6715469b2c8fad09ab1c55f7ca92952c3b88bc1fa368d5903d5e8c1c2",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    },
+    "human_crawl.fbx": {
+      "bytes": 468176,
+      "character": "X Bot",
+      "file": "human_crawl.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_crawl.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 55,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.412,
+          0.461
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c77c34",
+      "sha256": "33a8acebc8291850b6e6df1dc8bd745e140ff5b6e05c70c282e7662709db7762",
+      "tags": [
+        "loop",
+        "crawl"
+      ]
+    },
+    "human_crawl_back_fear.fbx": {
+      "bytes": 669248,
+      "character": "X Bot",
+      "file": "human_crawl_back_fear.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_crawl_back_fear.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 120,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.126,
+          0.207
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9ccc230",
+      "sha256": "930c64b3d148a0c35b3e76201b266c99149ad9c5b42488f643ca6aae500a8a52",
+      "tags": [
+        "loop",
+        "crawl",
+        "scared"
+      ]
+    },
+    "human_dying_back.fbx": {
+      "bytes": 677584,
+      "character": "X Bot",
+      "file": "human_dying_back.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_dying_back.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 139,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.105,
+          1.015
+        ],
+        "loop_gap_m": 1.324,
+        "mixamo_rig": true,
+        "root_travel_m": 0.975
+      },
+      "loopable": false,
+      "prefix": "c9c6dcf2",
+      "sha256": "fca7a58cd4e802fa1e798da017f32df83ed41a0baa62a150c747e9911b3012ef",
+      "tags": [
+        "death"
+      ]
+    },
+    "human_dying_knees.fbx": {
+      "bytes": 666016,
+      "character": "X Bot",
+      "file": "human_dying_knees.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_dying_knees.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 112,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.093,
+          1.032
+        ],
+        "loop_gap_m": 1.426,
+        "mixamo_rig": true,
+        "root_travel_m": 1.09
+      },
+      "loopable": false,
+      "prefix": "c9c62e30",
+      "sha256": "a7219b1f6014e70ea755fd4cd48e9fb43d6d0ed61876ea57ef564c7a1bd7eedc",
+      "tags": [
+        "death"
+      ]
+    },
+    "human_hit.fbx": {
+      "bytes": 385280,
+      "character": "X Bot",
+      "file": "human_hit.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_hit.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 14,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.985,
+          1.002
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c947d0",
+      "sha256": "d82bce53fdeb01e5aacbcf09d6fbd3e41fac5051bce11290076dd48245f5d171",
+      "tags": [
+        "hit"
+      ]
+    },
+    "human_idle.fbx": {
+      "bytes": 788464,
+      "character": "X Bot",
+      "file": "human_idle.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_idle.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 251,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.033,
+          1.035
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c972d1",
+      "sha256": "473abcb8a83adc67c896e0bcc24091a8290e1d268089ec3f2761f6dcb56b0f8e",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_idle_breathing.fbx": {
+      "bytes": 1107456,
+      "character": "X Bot",
+      "file": "human_idle_breathing.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_idle_breathing.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 299,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.0,
+          1.028
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6d0d5",
+      "sha256": "92478be8df862cbb48608593f3f956fe1a3223a9748958e52985d67a62d25f03",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_idle_weightshift.fbx": {
+      "bytes": 1643568,
+      "character": "X Bot",
+      "file": "human_idle_weightshift.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_idle_weightshift.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 500,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.003,
+          1.029
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c79c65",
+      "sha256": "1898af2577e150214ed6c172fc92c7b7607632b8dcc31f724a2c4e9f65776d7a",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_kneel_idle.fbx": {
+      "bytes": 623456,
+      "character": "X Bot",
+      "file": "human_kneel_idle.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_kneel_idle.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 129,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.532,
+          0.534
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cd9c47",
+      "sha256": "0a5885e53048b84794b86e7cb618669a77760ff8db7bb40d3ab0c0e04ad8b0ad",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_point_forward.fbx": {
+      "bytes": 686400,
+      "character": "X Bot",
+      "file": "human_point_forward.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_point_forward.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 142,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.006,
+          1.036
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": false,
+      "prefix": "c9c91d36",
+      "sha256": "a0bcf85fab4cc481a4ac2d0d900d60dc4675536e5ac31a6a01c7faafbb55e010",
+      "tags": [
+        "gesture"
+      ]
+    },
+    "human_pray_kneel.fbx": {
+      "bytes": 441984,
+      "character": "X Bot",
+      "file": "human_pray_kneel.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_pray_kneel.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 59,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.545,
+          0.546
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6a211",
+      "sha256": "128b9b6250ed83cd44b998646dd59f55f1597a23219ba3e402e8bf80c7e0d44d",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_pray_sway.fbx": {
+      "bytes": 492896,
+      "character": "X Bot",
+      "file": "human_pray_sway.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_pray_sway.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 98,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          1.008,
+          1.017
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6a884",
+      "sha256": "483738c92c31097afc71f7ca3df65c8b539c76706413f3710b3ae04a766f1d35",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "human_run.fbx": {
+      "bytes": 332720,
+      "character": "X Bot",
+      "file": "human_run.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_run.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 22,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.926,
+          1.034
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c99715",
+      "sha256": "2d8e4dd44a96db5f072813cacd5cab298551be3e2ab9b1182e5b01aa5f9f1936",
+      "tags": [
+        "loop",
+        "run"
+      ]
+    },
+    "human_run_tired.fbx": {
+      "bytes": 825856,
+      "character": "X Bot",
+      "file": "human_run_tired.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_run_tired.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 211,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.837,
+          1.016
+        ],
+        "loop_gap_m": 2.148,
+        "mixamo_rig": true,
+        "root_travel_m": 2.147
+      },
+      "loopable": false,
+      "prefix": "c9c8f9a7",
+      "sha256": "a7a3ad7779c0990b350641ca455f2f5d4ea8f8360888c0f3a875bf21c583b6d1",
+      "tags": [
+        "run"
+      ]
+    },
+    "human_sit_chair.fbx": {
+      "bytes": 589232,
+      "character": "X Bot",
+      "file": "human_sit_chair.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_sit_chair.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 90,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.617,
+          0.617
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9cb95c1",
+      "sha256": "7eb36606e32479dc7c544188d420adbcbdd21e23ce2f541deecf2634518541e3",
+      "tags": [
+        "loop",
+        "sit"
+      ]
+    },
+    "human_sit_floor.fbx": {
+      "bytes": 846128,
+      "character": "X Bot",
+      "file": "human_sit_floor.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_sit_floor.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 327,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.139,
+          0.139
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9ccd526",
+      "sha256": "f759814342963c607ca55c86fe3b631e9b332096ccbe9add25e02cc98335b6b2",
+      "tags": [
+        "loop",
+        "sit"
+      ]
+    },
+    "human_sneak.fbx": {
+      "bytes": 433424,
+      "character": "X Bot",
+      "file": "human_sneak.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_sneak.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 51,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.795,
+          0.859
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c8c6a4",
+      "sha256": "89263c6e9218bd43cacecfe4982d6c8d712e1f7ec1f96687190ad5af2011a7ec",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    },
+    "human_terrified.fbx": {
+      "bytes": 1791808,
+      "character": "X Bot",
+      "file": "human_terrified.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_terrified.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 601,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.823,
+          1.02
+        ],
+        "loop_gap_m": 0.184,
+        "mixamo_rig": true,
+        "root_travel_m": 0.123
+      },
+      "loopable": true,
+      "prefix": "c9c99025",
+      "sha256": "5781d1315546edee718e2c97427d9ad8fda8d2dbb1a61c6a6bbcafb1df999583",
+      "tags": [
+        "loop",
+        "scared"
+      ]
+    },
+    "human_walk_start.fbx": {
+      "bytes": 563376,
+      "character": "X Bot",
+      "file": "human_walk_start.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/human_walk_start.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 89,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.977,
+          1.044
+        ],
+        "loop_gap_m": 1.986,
+        "mixamo_rig": true,
+        "root_travel_m": 1.986
+      },
+      "loopable": false,
+      "prefix": "c9c8b661",
+      "sha256": "64d4d96801b6a325aca04f5ac2427db6c43c67a640b24577a46f3a1f3f18752c",
+      "tags": [
+        "walk"
+      ]
+    },
+    "old_man_idle.fbx": {
+      "bytes": 929232,
+      "character": "X Bot",
+      "file": "old_man_idle.fbx",
+      "fps": 30,
+      "inPlace": false,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/old_man_idle.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 366,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.983,
+          0.999
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6c004",
+      "sha256": "47520f8e3c963058a6cbe87878e4962f068c55e4cfad5bad93c3dcfdf77eaecd",
+      "tags": [
+        "loop",
+        "idle"
+      ]
+    },
+    "old_man_walk.fbx": {
+      "bytes": 365024,
+      "character": "X Bot",
+      "file": "old_man_walk.fbx",
+      "fps": 30,
+      "inPlace": true,
+      "ingested": "2026-11-07T05:07:47",
+      "inspect": {
+        "bones": 65,
+        "file": "mixamo/library/old_man_walk.fbx",
+        "flags": [],
+        "fps": 30,
+        "frames": 39,
+        "hips": "mixamorig:Hips",
+        "hips_height_m": [
+          0.92,
+          1.005
+        ],
+        "loop_gap_m": 0.0,
+        "mixamo_rig": true,
+        "root_travel_m": 0.0
+      },
+      "loopable": true,
+      "prefix": "c9c6c0c2",
+      "sha256": "35927412d17f55f89aa0db68e430279ddb89e8d96eb50af0f7f5b2e51b608aad",
+      "tags": [
+        "loop",
+        "walk"
+      ]
+    }
+  },
+  "licence": "Mixamo (Adobe): royalty-free for use in games/projects; do not redistribute raw animation files standalone.",
+  "source": "mixamo"
+}

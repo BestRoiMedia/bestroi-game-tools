@@ -1,0 +1,428 @@
+{
+ "clips": [
+  {
+   "file": "haint_walk_zombie",
+   "prefix": "c9cbd4d9",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_walk_zombie_b",
+   "prefix": "c9c60315",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_walk_creep",
+   "prefix": "c9c61776",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_run_zombie",
+   "prefix": "c9c6b0ab",
+   "tags": [
+    "loop",
+    "run"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_run_zombie_b",
+   "prefix": "c9cbd905",
+   "tags": [
+    "loop",
+    "run"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_crawl",
+   "prefix": "c9cbee0c",
+   "tags": [
+    "loop",
+    "crawl"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_crawl_allfours",
+   "prefix": "c9cca748",
+   "tags": [
+    "loop",
+    "crawl",
+    "run"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_crawl_low",
+   "prefix": "c9ccc173",
+   "tags": [
+    "loop",
+    "crawl"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_attack_overhead",
+   "prefix": "c9c713dd",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_attack_swipe",
+   "prefix": "c9cbd7ad",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_attack_punch",
+   "prefix": "c9c68115",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_attack_jab",
+   "prefix": "c9c67f8b",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_attack_bite_ground",
+   "prefix": "c9cc2349",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_scream",
+   "prefix": "c9ccbc37",
+   "tags": [
+    "tell"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_roar_mutant",
+   "prefix": "c9ccb4c2",
+   "tags": [
+    "tell"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_hit_flinch",
+   "prefix": "c9c68a0f",
+   "tags": [
+    "hit"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_hit_stumble",
+   "prefix": "c9c68ad5",
+   "tags": [
+    "hit"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_death_back",
+   "prefix": "c9cbda5a",
+   "tags": [
+    "death"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_death_forward",
+   "prefix": "c9cc240a",
+   "tags": [
+    "death"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_death_mutant",
+   "prefix": "c9c93d98",
+   "tags": [
+    "death"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_idle_alert",
+   "prefix": "c9c6726b",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_idle_twitch",
+   "prefix": "c9c6b3ad",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_idle_twitch_upright",
+   "prefix": "c9c6b467",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_idle_lookaround",
+   "prefix": "c9c67dc0",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_mutant_walk",
+   "prefix": "c9c93a8c",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_mutant_run",
+   "prefix": "c9c93cdc",
+   "tags": [
+    "loop",
+    "run"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "haint_mutant_swipe",
+   "prefix": "c9c93c1d",
+   "tags": [
+    "attack"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "haint_mutant_idle",
+   "prefix": "c9c93f13",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_idle",
+   "prefix": "c9c972d1",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_idle_breathing",
+   "prefix": "c9c6d0d5",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_idle_weightshift",
+   "prefix": "c9c79c65",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_kneel_idle",
+   "prefix": "c9cd9c47",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_walk_start",
+   "prefix": "c9c8b661",
+   "tags": [
+    "walk"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_run",
+   "prefix": "c9c99715",
+   "tags": [
+    "loop",
+    "run"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "human_run_tired",
+   "prefix": "c9c8f9a7",
+   "tags": [
+    "run"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_sneak",
+   "prefix": "c9c8c6a4",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "human_crawl",
+   "prefix": "c9c77c34",
+   "tags": [
+    "loop",
+    "crawl"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "human_crawl_back_fear",
+   "prefix": "c9ccc230",
+   "tags": [
+    "loop",
+    "crawl",
+    "scared"
+   ],
+   "inPlace": true
+  },
+  {
+   "file": "human_terrified",
+   "prefix": "c9c99025",
+   "tags": [
+    "loop",
+    "scared"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_hit",
+   "prefix": "c9c947d0",
+   "tags": [
+    "hit"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_dying_back",
+   "prefix": "c9c6dcf2",
+   "tags": [
+    "death"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_dying_knees",
+   "prefix": "c9c62e30",
+   "tags": [
+    "death"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_pray_kneel",
+   "prefix": "c9c6a211",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_pray_sway",
+   "prefix": "c9c6a884",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_sit_chair",
+   "prefix": "c9cb95c1",
+   "tags": [
+    "loop",
+    "sit"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_sit_floor",
+   "prefix": "c9ccd526",
+   "tags": [
+    "loop",
+    "sit"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "human_point_forward",
+   "prefix": "c9c91d36",
+   "tags": [
+    "gesture"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "old_man_idle",
+   "prefix": "c9c6c004",
+   "tags": [
+    "loop",
+    "idle"
+   ],
+   "inPlace": false
+  },
+  {
+   "file": "old_man_walk",
+   "prefix": "c9c6c0c2",
+   "tags": [
+    "loop",
+    "walk"
+   ],
+   "inPlace": true
+  }
+ ]
+}

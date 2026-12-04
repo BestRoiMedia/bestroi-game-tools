@@ -1,0 +1,21 @@
+asset dojo_bay {
+    floor_blank = box([4m, 12cm, 3m], material: "aged_cedar")
+    floor = ground(floor_blank)
+    left_mount = socket(floor, name: "post_left", from: "top", offset: [-150cm, 0cm, 0cm])
+    right_mount = socket(left_mount, name: "post_right", from: "top", offset: [150cm, 0cm, 0cm])
+    post_blank = box([24cm, 220cm, 24cm], bevel: 4mm, material: "aged_cedar")
+    post = destructible(post_blank, strength: 80)
+    mount post.bottom -> right_mount.post_left flush as left_post
+    mount post.bottom -> right_mount.post_right flush as right_post
+    beam = box([340cm, 22cm, 28cm], bevel: 4mm, material: "aged_cedar")
+    center_mount = socket(left_post, name: "beam_center", from: "top", offset: [150cm, 0cm, 0cm])
+    mount beam.bottom -> center_mount.beam_center flush as lintel
+    require grounding(floor) <= 0.1mm
+    require contact(left_post.bottom, right_mount.post_left) <= 0.1mm
+    require contact(right_post.bottom, right_mount.post_right) <= 0.1mm
+    require contact(lintel.bottom, center_mount.beam_center) <= 0.1mm
+    require interpenetration(floor, left_post) <= 0.1mm3
+    show floor, left_post, right_post, lintel
+    inspect clay sockets
+    capture turntable duration: 2s fps: 24
+}

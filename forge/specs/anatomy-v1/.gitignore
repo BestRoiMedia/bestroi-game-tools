@@ -1,0 +1,3 @@
+.bin/
+.server.pid
+.server.log

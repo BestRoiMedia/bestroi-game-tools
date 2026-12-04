@@ -1,0 +1,4 @@
+{"body":{"gender":0.0,"age":0.45,"muscle":0.55,"weight":0.4},
+ "props":{"staff":{"a":[-0.3,-0.42,0.6],"b":[-0.3,-0.42,1.6],"radius":0.016,"color":[0.55,0.45,0.35]}},
+ "grips":[{"hand":"R","prop":"staff","at":0.5,"thumb_toward":"b","back":[-1,0,0],"elbow_hint":[-0.5,0.3,-1]}],
+ "views":[{"name":"side","yaw":90,"pitch":0,"frame":"hand.R","size":[800,800]}]}

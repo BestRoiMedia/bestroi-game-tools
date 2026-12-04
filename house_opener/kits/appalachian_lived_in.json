@@ -1,0 +1,80 @@
+{
+ "_doc": "House Opener dressing kit. alt: smaller stand-ins tried in order when the prop does not fit. Prop names are FBX file stems searched under --assets roots (first root wins on duplicates). place: wall|corner(wall+prefer corner)|center|floor(carpet, walkable)|around(chairs around the last 'table')|window(curtains)|wall_hang|ceiling. Flags: loot -> SOCKET_loot_*, hide -> SOCKET_hide_*. Front of every pack prop = -Y (Unity +Z). Material names are Unity material names (the FBX keeps them; Unity remaps by name).",
+ "name": "appalachian_lived_in",
+ "wear": "worn",
+ "max_prop_tris": 6000,
+ "materials": {
+  "wall": "Wall_B_wallpaper_A_worn", "wall_kitchen": "Wall_A_plaster_worn", "wall_bath": "Wall_tiles_worn",
+  "wall_garage": "Wall_concrete_worn", "wall_storage": "Wall_B_plaster_worn", "wall_bedroom": "Wall_B_plaster_worn",
+  "floor": "Floor_wooden_A_worn", "floor_bath": "Floor_tiles_A_worn", "floor_kitchen": "Floor_tiles_B_worn",
+  "floor_garage": "Floor_concrete_worn", "ceiling": "Ceiling_plaster_worn", "trim": "Molding_white_worn",
+  "stair": "Stairs_main_worn", "blackout": "HO_Blackout", "garage_door": "Door_GarageWhite"
+ },
+ "uv_scale": {"wall": 0.5, "floor": 0.5, "ceiling": 0.5},
+ "rooms": {
+  "living": [
+   {"prop": "Sofa_3seat", "alt": ["Sofa_2seat", "Sofa_1seat"], "place": "wall", "prefer": "center", "hide": true},
+   {"prop": "Table_coffee", "alt": ["Side_table_C"], "place": "center", "loot": true},
+   {"prop": "Carpet_persian_A", "alt": ["Carpet_persian_B", "Carpet_C", "Carpet_B"], "place": "floor"},
+   {"prop": "Sofa_1seat", "place": "wall", "prefer": "corner"},
+   {"prop": "Bookshelf", "alt": ["Bookcase_A", "Shelf_wooden_standing"], "place": "wall", "prefer": "corner", "loot": true},
+   {"prop": "Side_table_A", "place": "wall", "loot": true},
+   {"prop": "Lamp_standing", "place": "wall", "prefer": "corner"},
+   {"prop": "Painting_A", "place": "wall_hang"},
+   {"prop": "Windowblinds_open_A", "place": "window", "hang": true, "fit_width": true, "count": 4},
+   {"prop": "Lamp_ceiling_ball", "place": "ceiling"}
+  ],
+  "kitchen": [
+   {"prop": "Fridge", "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Stove", "place": "wall", "loot": true},
+   {"prop": "Kitchen_counter_sink", "place": "wall", "loot": true},
+   {"prop": "Kitchen_counter_A", "place": "wall", "loot": true, "count": 2},
+   {"prop": "Table_wooden", "place": "center", "table": true, "loot": true},
+   {"prop": "Chair_kitchen", "place": "around", "count": 3},
+   {"prop": "Trashcan", "place": "wall", "prefer": "corner"},
+   {"prop": "Windowblinds_closed", "place": "window", "hang": true, "fit_width": true, "count": 2},
+   {"prop": "Lamp_ceiling_round", "place": "ceiling"}
+  ],
+  "bedroom": [
+   {"prop": "Bed_twin", "alt": ["Bed_single_person"], "place": "wall", "prefer": "center", "hide": true},
+   {"prop": "Side_table_B", "place": "wall", "prefer": "beside", "beside": "Bed_twin", "loot": true},
+   {"prop": "Dresser_A", "place": "wall", "loot": true},
+   {"prop": "Wardrobe", "alt": ["Dresser_B", "Cabinet_A"], "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Carpet_A", "place": "floor"},
+   {"prop": "Laundry_basket_A", "place": "wall", "prefer": "corner"},
+   {"prop": "Painting_B", "place": "wall_hang"},
+   {"prop": "Windowblinds_open_B", "place": "window", "hang": true, "fit_width": true, "count": 2},
+   {"prop": "Lamp_ceiling_cone_A", "place": "ceiling"}
+  ],
+  "bath": [
+   {"prop": "Bathtub", "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Toilet", "place": "wall"},
+   {"prop": "Bathroom_sink", "place": "wall", "loot": true},
+   {"prop": "Bathroom_cabinet", "place": "wall", "loot": true},
+   {"prop": "Lamp_ceiling_round", "place": "ceiling"}
+  ],
+  "hall": [
+   {"prop": "Shelf_short", "place": "wall", "loot": true},
+   {"prop": "Carpet_B", "place": "floor"},
+   {"prop": "Painting_C", "place": "wall_hang"},
+   {"prop": "Lamp_ceiling_ball", "place": "ceiling"}
+  ],
+  "garage": [
+   {"prop": "Shelf_metal_standing", "place": "wall", "loot": true, "count": 2},
+   {"prop": "Workdesk", "alt": ["Garage_table", "Shelf_metal_single"], "place": "wall", "loot": true},
+   {"prop": "Barrel", "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Wooden_crate", "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Cardboard_box_A", "place": "wall", "count": 2},
+   {"prop": "Pallet", "place": "wall"},
+   {"prop": "Lamp_hanging_fluorescent", "place": "ceiling"}
+  ],
+  "storage": [
+   {"prop": "Shelf_metal_standing", "place": "wall", "loot": true},
+   {"prop": "Cardboard_box_B", "place": "wall", "prefer": "corner", "count": 2},
+   {"prop": "Storage_box_A", "place": "wall"},
+   {"prop": "Wooden_crate", "place": "wall", "prefer": "corner", "hide": true},
+   {"prop": "Laundry_basket_B", "place": "wall"},
+   {"prop": "Lamp_ceiling_cone_A", "place": "ceiling"}
+  ]
+ }
+}

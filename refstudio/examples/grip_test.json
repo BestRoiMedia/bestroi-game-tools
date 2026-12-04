@@ -1,0 +1,5 @@
+{"body":{"gender":0.0,"age":0.5,"muscle":0.5,"weight":0.45},
+ "props":{"staff":{"a":[-0.9,-0.32,1.1],"b":[0.9,-0.32,1.1],"radius":0.016}},
+ "grips":[{"hand":"R","prop":"staff","at":0.38,"thumb_toward":"b","back":[0,-0.6,0.8]},
+          {"hand":"L","prop":"staff","at":0.62,"thumb_toward":"a","back":[0,-0.6,0.8]}],
+ "views":[{"name":"front","yaw":0,"pitch":0,"frame":"full"},{"name":"hands","yaw":0,"pitch":15,"frame":"hands","size":[1200,700]}]}

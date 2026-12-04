@@ -1,0 +1,24 @@
+asset rigged_samurai_mannequin {
+    role "character"
+    use_style "iron_armory"
+    tags "character", "rigged", "biped", "mannequin"
+
+    torso = transform(box([34cm, 62cm, 22cm], bevel: 9mm, material: "dark_oak"), translation: [0m, 120cm, 0m])
+    head = transform(box([22cm, 26cm, 22cm], bevel: 9mm, material: "bronze"), translation: [0m, 166cm, 0m])
+    arm_l = transform(box([66cm, 12cm, 12cm], bevel: 8mm, material: "dark_oak"), translation: [48cm, 142cm, 0m])
+    arm_r = transform(box([66cm, 12cm, 12cm], bevel: 8mm, material: "dark_oak"), translation: [-48cm, 142cm, 0m])
+    leg_l = ground(transform(box([16cm, 94cm, 16cm], bevel: 8mm, material: "iron"), translation: [12cm, 0m, 0m]))
+    leg_r = ground(transform(box([16cm, 94cm, 16cm], bevel: 8mm, material: "iron"), translation: [-12cm, 0m, 0m]))
+    body = union(torso, head, arm_l, arm_r, leg_l, leg_r)
+
+    hero = auto_rig(body, height: 178cm)
+    katana = extrude(profile: profiles.blade, height: human.arm_reach, divisions: 4, taper: 0.72, material: "forged_steel")
+    mount katana.bottom -> hero.node.RightHand flush as held_katana
+
+    require uv_valid(body) <= 0
+    require rig_integrity(hero) <= 0
+    require style_compliance() <= 0
+
+    show hero, held_katana
+    inspect pbr sockets
+}
