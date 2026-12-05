@@ -106,15 +106,15 @@ python3 house_opener/house_opener.py selftest
 
 </details>
 
-### `model-opt` — WARN · 21,692 → 4,000 tris (1.45 MB → 0.51 MB), normal map baked
+### `model-opt` — PASS · 15,744 → 2,500 tris (6.3x reduction), albedo & normal maps baked
 
 ```sh
-python3 model_opt/model_opt.py one ./demo/totem_high.glb --name totem --out ./demo/opt --tris 4000 --tex 1024
+python3 model_opt/model_opt.py one ./demo/sculpt_high.glb --name sculpt --out ./demo/opt --tris 2500 --tex 1024
 ```
 
-**Before (21,692 tris) vs. after (4,000 tris) silhouette comparison**
+**Before (15,744 tris) vs. after (2,500 tris, 1024px) silhouette & texture match**
 
-![Side-by-side before and after decimation render comparing 21,692 vs 4,000 triangles](docs/showcase/model-opt/compare.png)
+![Side-by-side before and after decimation render comparing 15,744 vs 2,500 triangles](docs/showcase/model-opt/compare.png)
 
 **Baked 1024px tangent-space normal map preserving surface curvature**
 
@@ -125,14 +125,16 @@ python3 model_opt/model_opt.py one ./demo/totem_high.glb --name totem --out ./de
 
 ```json
 {
-  "name": "totem",
-  "result": "WARN",
-  "tris_before": 21692,
-  "tris_after": 4000,
+  "name": "sculpt",
+  "result": "PASS",
+  "issues": [],
+  "tris_before": 15744,
+  "tris_after": 2500,
   "baked": true,
-  "textures_out": { "normal": "totem_normal.png" },
-  "source_mb": 1.45,
-  "output_mb": 0.51
+  "textures_out": {
+    "albedo": "sculpt_albedo.png",
+    "normal": "sculpt_normal.png"
+  }
 }
 ```
 
